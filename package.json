@@ -9,7 +9,7 @@
     "build": "tsc --noEmit && vite build",
     "e2e": "playwright test browser.spec.ts",
     "local": "vite build --mode desktop --outDir local-dist && node local.mjs",
-    "checklocal": "playwright test local.spec.ts"
+    "checklocal": "vite build --mode desktop --outDir local-dist && playwright test local.spec.ts"
   },
   "keywords": [],
   "author": "",

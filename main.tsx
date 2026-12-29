@@ -250,6 +250,107 @@ const icons = [
   Telescope,
 ];
 const pic = (e: Entry) => e.data.Imagem || "/night.svg";
+type Version = { seq: number; at: string; snapshot: Entry };
+function Versions({
+  current,
+  restore,
+}: {
+  current: Entry;
+  restore: (e: Entry) => void;
+}) {
+  const [versions, show] = use<Version[]>([]),
+    [err, message] = use(""),
+    [busy, wait] = use(false),
+    [more, setMore] = use(true);
+  async function load() {
+    wait(true);
+    try {
+      const before = versions.at(-1)?.seq;
+      if (local) {
+        const list = await api("versions", { id: current.id, before });
+        setMore(list.length === 25);
+        show([...versions, ...list]);
+      } else {
+        let request = db!
+          .from("history")
+          .select("*")
+          .eq("snapshot->>id", current.id)
+          .order("seq", { ascending: false })
+          .limit(25);
+        if (before) request = request.lt("seq", before);
+        const { data, error } = await request;
+        if (error) throw error;
+        setMore(data.length === 25);
+        show([...versions, ...data]);
+      }
+      message("");
+    } catch (e: any) {
+      message(e.message);
+    } finally {
+      wait(false);
+    }
+  }
+  return (
+    <details
+      onToggle={(ev) => {
+        if (ev.currentTarget.open && !versions.length) load();
+      }}
+    >
+      <summary>Versões da ficha · revisão {current.rev}</summary>
+      <p>
+        Confira as diferenças com a revisão atual. A restauração só é gravada ao
+        salvar a ficha.
+      </p>
+      {versions.map(({ snapshot: v, seq, at }) => {
+        const data: Record<string, string> = {
+            Nome: v.name,
+            Revisão: v.state,
+            ...v.data,
+          },
+          now: Record<string, string> = {
+            Nome: current.name,
+            Revisão: current.state,
+            ...current.data,
+          };
+        const keys = [
+          ...new Set([...Object.keys(data), ...Object.keys(now)]),
+        ].filter((k) => data[k] !== now[k]);
+        return (
+          <section key={seq} className="version">
+            <b>
+              Versão {v.rev} · {new Date(at).toLocaleString("pt-BR")}
+            </b>
+            {keys.length ? (
+              <>
+                {keys.map((k) => (
+                  <div key={k}>
+                    <small>{k.replaceAll("_", " ")}</small>
+                    <p>Antes — {data[k] || "Vazio"}</p>
+                    <p>Hoje — {now[k] || "Vazio"}</p>
+                  </div>
+                ))}
+                <button
+                  className="link"
+                  onClick={() => restore({ ...parse(v), rev: current.rev })}
+                >
+                  Revisar restauração da versão {v.rev}
+                </button>
+              </>
+            ) : (
+              <p>Conteúdo igual ao atual.</p>
+            )}
+          </section>
+        );
+      })}
+      {err && <p role="alert">{err}</p>}
+      {(err || (versions.length > 0 && more)) && (
+        <button disabled={busy} onClick={load}>
+          Consultar mais versões
+        </button>
+      )}
+    </details>
+  );
+}
 function Desk({ exit }: { exit: () => void }) {
   const [records, set] = use<Entry[]>([]),
     [page, go] = use(0),
@@ -640,6 +741,16 @@ function Desk({ exit }: { exit: () => void }) {
                 Editar ficha
               </button>
             )}
+            {!past && (
+              <Versions
+                key={selected.id}
+                current={selected}
+                restore={(e) => {
+                  M("Restauração em revisão. Salvar criará uma nova versão.");
+                  E(e);
+                }}
+              />
+            )}
             {selected.data.Imagem && (
               <img
                 className="max-h-96"
@@ -686,6 +797,16 @@ function Desk({ exit }: { exit: () => void }) {
               block(
                 "Equipes em " + y,
                 teams.filter((t) => members(t).includes(selected.id)),
+              )}
+            {selected.kind === "Equipes" &&
+              norm(selected.name) === "sociedade da justica" &&
+              block(
+                "Referências editoriais",
+                all.filter(
+                  (e) =>
+                    e.kind === "Fontes" &&
+                    e.name.startsWith("Sociedade da Justiça ·"),
+                ),
               )}
             {block("Registros relacionados", rel)}
           </>
@@ -1098,6 +1219,12 @@ function Desk({ exit }: { exit: () => void }) {
           <form
             onSubmit={(ev) => {
               ev.preventDefault();
+              const prior = records.find((e) => e.id === edit.id);
+              if (
+                prior?.state === "Confirmado" &&
+                !confirm("Gravar uma nova versão deste registro confirmado?")
+              )
+                return;
               save([edit]);
             }}
           >

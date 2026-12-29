@@ -9,13 +9,17 @@ import {
 } from "node:crypto";
 import { extname, resolve } from "node:path";
 process.umask(0o077);
-mkdirSync("private", { recursive: true });
-const secret = "private/acesso.txt";
+const root = process.env.ARCHIVE_TEST_ROOT || "private";
+mkdirSync(root, { recursive: true });
+const secret = resolve(root, "acesso.txt");
 if (!existsSync(secret))
   writeFileSync(secret, randomBytes(24).toString("base64url"), { mode: 0o600 });
 const hash = (s) => createHash("sha256").update(s).digest();
-const pass = hash(readFileSync(secret, "utf8").trim());
-const db = new PGlite("private/pg");
+const password = readFileSync(secret, "utf8").trim();
+if (!password)
+  throw Error("Senha local vazia. Defina uma senha antes de iniciar.");
+const pass = hash(password);
+const db = new PGlite(resolve(root, "pg"));
 const read = (f) => readFileSync(f, "utf8");
 if (
   !(await db.query("select to_regclass('public.entries') as name")).rows[0].name
@@ -41,11 +45,21 @@ if (
     .rows[0].idx
 )
   await db.exec(read("migracao-3.sql"));
+if (
+  !(
+    await db.query("select to_regprocedure('archive.validate_details()') as fn")
+  ).rows[0].fn
+)
+  await db.exec(read("migracao-4.sql"));
 const id = (await db.query("select id from archive.owner")).rows[0].id;
 await db.exec("set app.uid='" + id + "';set role authenticated");
-if (!existsSync("private/pesquisa-v3")) {
+for (const [marker, file] of [
+  [resolve(root, "pesquisa-v3"), "pesquisa.json"],
+  [resolve(root, "pesquisa-v4"), "era-ouro.json"],
+]) {
+  if (existsSync(marker)) continue;
   const before = (await db.query("select * from public.catalog")).rows;
-  const incoming = JSON.parse(read("pesquisa.json"));
+  const incoming = JSON.parse(read(file));
   const remap = new Map();
   for (const e of incoming.filter((a) => a.kind === "Personagens")) {
     const prior = before.find(
@@ -57,11 +71,13 @@ if (!existsSync("private/pesquisa-v3")) {
     (e) => !remap.has(e.id) && !before.some((a) => a.id === e.id),
   );
   for (const e of batch)
-    if (remap.has(e.data.Participantes))
-      e.data.Participantes = remap.get(e.data.Participantes);
+    if (e.data.Participantes)
+      e.data.Participantes = e.data.Participantes.split(",")
+        .map((id) => remap.get(id) ?? id)
+        .join(",");
   if (batch.length)
     await db.query("select save_batch($1::jsonb)", [JSON.stringify(batch)]);
-  writeFileSync("private/pesquisa-v3", "ok");
+  writeFileSync(marker, "ok");
 }
 const port = Number(process.env.LOCAL_PORT || 4188),
   host = "127.0.0.1:" + port;
@@ -140,6 +156,13 @@ createServer(async (req, res) => {
           (await db.query("select * from public.catalog order by name")).rows,
         ),
       );
+    if (req.url === "/versions") {
+      const result = await db.query(
+        "select * from public.history where snapshot->>'id'=$1 and ($2::bigint is null or seq<$2) order by seq desc limit 25",
+        [data.id, data.before ?? null],
+      );
+      return res.end(JSON.stringify(result.rows));
+    }
     if (req.url === "/history")
       return res.end(
         JSON.stringify(
