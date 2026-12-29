@@ -1,0 +1,2 @@
+with teams as (select gen_random_uuid() id,n from unnest(array['Sociedade da Justiça','Companhia da Liberdade','Liga da Justiça','Corporação Infinito','Titãs','Justiça Jovem','Guardiões Globais','Renegados','Aves de Rapina','Esquadrão Suicida','Checkmate']) n), added as (insert into public.entries(id,name,kind,state) select id,n,'Equipes','Pendente' from teams where not exists(select from public.entries where kind='Equipes' and name=n) returning id,kind)
+insert into public.details select id,kind,'{}'::jsonb from added;

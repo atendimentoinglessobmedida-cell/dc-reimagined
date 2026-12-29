@@ -1,0 +1,197 @@
+[
+  {
+    "id": "c59dd0a0-e993-5b5e-9761-63b6ed5b26e1",
+    "name": "Slam Bradley",
+    "kind": "Personagens",
+    "state": "Proposta",
+    "rev": 0,
+    "data": {
+      "Identidade_civil": "Slam Bradley",
+      "Editora": "DC Comics",
+      "Criadores": "Malcolm Wheeler-Nicholson, Jerry Siegel e Joe Shuster",
+      "Publicação": "Detective Comics #1",
+      "Ano_editorial": "1937",
+      "Referências": "https://en.wikipedia.org/wiki/Slam_Bradley"
+    }
+  },
+  {
+    "id": "f9bf6950-ea17-5afb-99f1-72884d8d0ff7",
+    "name": "Slam Bradley · Detective Comics #1",
+    "kind": "Fontes",
+    "state": "Referência histórica",
+    "rev": 0,
+    "data": {
+      "Participantes": "c59dd0a0-e993-5b5e-9761-63b6ed5b26e1",
+      "Ano_editorial": "1937",
+      "Editora": "DC Comics",
+      "Criadores": "Malcolm Wheeler-Nicholson, Jerry Siegel e Joe Shuster",
+      "Publicação": "Detective Comics #1",
+      "Referências": "https://en.wikipedia.org/wiki/Slam_Bradley"
+    }
+  },
+  {
+    "id": "cfab239a-5d18-5645-b819-0b6ee1e1d681",
+    "name": "Superman",
+    "kind": "Personagens",
+    "state": "Proposta",
+    "rev": 0,
+    "data": {
+      "Identidade_civil": "Clark Kent",
+      "Editora": "DC Comics",
+      "Criadores": "Jerry Siegel e Joe Shuster",
+      "Publicação": "Action Comics #1",
+      "Ano_editorial": "1938",
+      "Referências": "https://en.wikipedia.org/wiki/Superman"
+    }
+  },
+  {
+    "id": "ae74d0f0-b567-5d3f-b678-ea6b547e21ca",
+    "name": "Superman · Action Comics #1",
+    "kind": "Fontes",
+    "state": "Referência histórica",
+    "rev": 0,
+    "data": {
+      "Participantes": "cfab239a-5d18-5645-b819-0b6ee1e1d681",
+      "Ano_editorial": "1938",
+      "Editora": "DC Comics",
+      "Criadores": "Jerry Siegel e Joe Shuster",
+      "Publicação": "Action Comics #1",
+      "Referências": "https://en.wikipedia.org/wiki/Superman"
+    }
+  },
+  {
+    "id": "d54170d5-6a09-5939-a3dc-7d29b3ff9586",
+    "name": "Zatara",
+    "kind": "Personagens",
+    "state": "Proposta",
+    "rev": 0,
+    "data": {
+      "Identidade_civil": "Giovanni Zatara",
+      "Editora": "DC Comics",
+      "Criadores": "Fred Guardineer",
+      "Publicação": "Action Comics #1",
+      "Ano_editorial": "1938",
+      "Referências": "https://en.wikipedia.org/wiki/Zatara"
+    }
+  },
+  {
+    "id": "2b885c65-322e-5d46-80c9-1dbdd4329c46",
+    "name": "Zatara · Action Comics #1",
+    "kind": "Fontes",
+    "state": "Referência histórica",
+    "rev": 0,
+    "data": {
+      "Participantes": "d54170d5-6a09-5939-a3dc-7d29b3ff9586",
+      "Ano_editorial": "1938",
+      "Editora": "DC Comics",
+      "Criadores": "Fred Guardineer",
+      "Publicação": "Action Comics #1",
+      "Referências": "https://en.wikipedia.org/wiki/Zatara"
+    }
+  },
+  {
+    "id": "e8aa0b69-9b04-5767-a380-ea78ebb1bcdc",
+    "name": "Crimson Avenger",
+    "kind": "Personagens",
+    "state": "Proposta",
+    "rev": 0,
+    "data": {
+      "Identidade_civil": "Lee Walter Travis",
+      "Editora": "DC Comics",
+      "Criadores": "Jim Chambers",
+      "Publicação": "Detective Comics #20",
+      "Ano_editorial": "1938",
+      "Referências": "https://en.wikipedia.org/wiki/Crimson_Avenger_(Lee_Travis)"
+    }
+  },
+  {
+    "id": "061a49ef-a109-532e-974b-2a5ce4e0e735",
+    "name": "Crimson Avenger · Detective Comics #20",
+    "kind": "Fontes",
+    "state": "Referência histórica",
+    "rev": 0,
+    "data": {
+      "Participantes": "e8aa0b69-9b04-5767-a380-ea78ebb1bcdc",
+      "Ano_editorial": "1938",
+      "Editora": "DC Comics",
+      "Criadores": "Jim Chambers",
+      "Publicação": "Detective Comics #20",
+      "Referências": "https://en.wikipedia.org/wiki/Crimson_Avenger_(Lee_Travis)"
+    }
+  },
+  {
+    "id": "435b3b70-bfc2-5296-a53c-f661cc7c646a",
+    "name": "Batman",
+    "kind": "Personagens",
+    "state": "Proposta",
+    "rev": 0,
+    "data": {
+      "Identidade_civil": "Bruce Wayne",
+      "Editora": "DC Comics",
+      "Criadores": "Bob Kane e Bill Finger",
+      "Publicação": "Detective Comics #27",
+      "Ano_editorial": "1939",
+      "Referências": "https://en.wikipedia.org/wiki/Batman"
+    }
+  },
+  {
+    "id": "39f9c1ad-027e-5ada-971a-f01ddf3e3b4f",
+    "name": "Batman · Detective Comics #27",
+    "kind": "Fontes",
+    "state": "Referência histórica",
+    "rev": 0,
+    "data": {
+      "Participantes": "435b3b70-bfc2-5296-a53c-f661cc7c646a",
+      "Ano_editorial": "1939",
+      "Editora": "DC Comics",
+      "Criadores": "Bob Kane e Bill Finger",
+      "Publicação": "Detective Comics #27",
+      "Referências": "https://en.wikipedia.org/wiki/Batman"
+    }
+  },
+  {
+    "id": "2f40709b-284f-5dd2-bf96-ac7f2e2c71f1",
+    "name": "The Flame · Wonderworld Comics #3",
+    "kind": "Fontes",
+    "state": "Referência histórica",
+    "rev": 0,
+    "data": {
+      "Participantes": "7092fc4c-bab0-5f4f-bd0d-bfc615c585c9",
+      "Ano_editorial": "1939",
+      "Editora": "Fox Feature Syndicate",
+      "Criadores": "Will Eisner e Lou Fine",
+      "Publicação": "Wonderworld Comics #3",
+      "Referências": "https://en.wikipedia.org/wiki/The_Flame_(comics)"
+    }
+  },
+  {
+    "id": "9475f15f-b62e-5908-b6ed-867a9d4ac323",
+    "name": "The Black Terror · Exciting Comics #9",
+    "kind": "Fontes",
+    "state": "Referência histórica",
+    "rev": 0,
+    "data": {
+      "Participantes": "93b65917-8e99-5fee-bb45-56f6675aab07",
+      "Ano_editorial": "1941",
+      "Editora": "Nedor Comics",
+      "Criadores": "Richard E. Hughes e Don Gabrielson",
+      "Publicação": "Exciting Comics #9",
+      "Referências": "https://en.wikipedia.org/wiki/Black_Terror"
+    }
+  },
+  {
+    "id": "144aef31-0762-5064-b6d4-7827169d2243",
+    "name": "Fighting Yank · Startling Comics #10",
+    "kind": "Fontes",
+    "state": "Referência histórica",
+    "rev": 0,
+    "data": {
+      "Participantes": "c8c07d2c-2fd5-511e-bf90-59f731183a5a",
+      "Ano_editorial": "1941",
+      "Editora": "Nedor Comics",
+      "Criadores": "Richard E. Hughes e Jon L. Blummer",
+      "Publicação": "Startling Comics #10",
+      "Referências": "https://en.wikipedia.org/wiki/Fighting_Yank"
+    }
+  }
+]
