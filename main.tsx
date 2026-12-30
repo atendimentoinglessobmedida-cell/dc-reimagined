@@ -255,7 +255,15 @@ const icons = [
   ScrollText,
   Telescope,
 ];
-const pic = (e: Entry) => e.data.Imagem || (import.meta.env.BASE_URL + "night.svg");
+const microImages: Record<string,string> = {"Superman":"https://jerome.galica.free.fr/dc%20comics/Superman/0Superman0.gif","Batman":"https://jerome.galica.free.fr/dc%20comics/Batman/Batman_TD.gif","Gavião Negro (Carter Hall)":"https://jerome.galica.free.fr/dc%20comics/Hawkman.gif","Sociedade da Justiça":"https://jerome.galica.free.fr/dc%20comics/Jsa/JSA_logo.gif","Corporação Infinito":"https://jerome.galica.free.fr/dc%20comics/Jsa/infinityinc/inflogo1.gif"};
+const wikiTeams: Record<string,string> = {"Sociedade da Justiça":"Justice Society of America","Companhia da Liberdade":"Freedom Fighters (comics)","Liga da Justiça":"Justice League","Corporação Infinito":"Infinity, Inc.","Titãs":"Teen Titans","Justiça Jovem":"Young Justice","Guardiões Globais":"Global Guardians","Renegados":"Outsiders (comics)","Aves de Rapina":"Birds of Prey (team)","Esquadrão Suicida":"Suicide Squad","Checkmate":"Checkmate (comics)"};
+const pic = (e: Entry) => e.data.Imagem || microImages[e.name] || (import.meta.env.BASE_URL + "night.svg");
+const portraitCache = new Map<string,Promise<string>>();
+function Portrait({entry,detail=false}:{entry:Entry;detail?:boolean}) {
+ const [src,setSrc]=use(pic(entry)); const [credit,setCredit]=use("");
+ useEffect(()=>{let alive=true;setSrc(pic(entry));setCredit("");if(entry.data.Imagem)return;const refs=entry.data.Referências||"";const match=refs.match(/https:\\/\\/en\\.wikipedia\\.org\\/wiki\\/([^\\s#]+)/);const title=wikiTeams[entry.name]||(match&&!match[1].includes("Project_Superpowers")?decodeURIComponent(match[1]):entry.name+" (comics)");if(!portraitCache.has(title)){portraitCache.set(title,fetch("https://en.wikipedia.org/w/api.php?origin=*&action=query&format=json&redirects=1&prop=pageimages&pithumbsize=360&pilicense=free&titles="+encodeURIComponent(title)).then(r=>r.json()).then(j=>{const p:any=Object.values(j.query?.pages||{})[0];return p?.thumbnail?.source||""}).catch(()=>""))}portraitCache.get(title)?.then(url=>{if(alive&&url){setSrc(url);setCredit("Wikimedia · "+title)}});return()=>{alive=false}},[entry.id,entry.name,entry.data.Imagem]);
+ return <div className="portrait-media"><img className={detail?"max-h-96":""} loading="lazy" alt={entry.name} src={src} onError={()=>setSrc(import.meta.env.BASE_URL+"night.svg")} style={{objectFit:"contain",width:"100%"}}/>{detail&&<small>{credit||(src===microImages[entry.name]?"Micro-heróis · Jérôme Galica":src.endsWith("night.svg")?"Imagem ainda não localizada":"Imagem de referência")}</small>}</div>;
+}
 type Version = { seq: number; at: string; snapshot: Entry };
 function Versions({
   current,
@@ -491,17 +499,8 @@ function Desk({ exit }: { exit: () => void }) {
       <div className="cards">
         {list.map((e) => (
           <button className="card" key={e.id} onClick={() => S(e)}>
-            {e.kind === "Personagens" && !e.data.Imagem ? (
-              <div className={"monogram m" + (parseInt(e.id[0], 16) % 4)}>
-                <span>
-                  {e.name
-                    .replace(/^The /, "")
-                    .split(" ")
-                    .slice(0, 2)
-                    .map((w) => w[0])
-                    .join("")}
-                </span>
-                <small>Sem retrato</small>
+            {["Personagens","Equipes","Atlas","Imagens"].includes(e.kind) && <Portrait entry={e}/>}
+            <small>Sem retrato</small>
               </div>
             ) : (
               ["Personagens", "Atlas", "Imagens"].includes(e.kind) && (
@@ -757,13 +756,7 @@ function Desk({ exit }: { exit: () => void }) {
                 }}
               />
             )}
-            {selected.data.Imagem && (
-              <img
-                className="max-h-96"
-                src={pic(selected)}
-                onError={(e) => (e.currentTarget.src = (import.meta.env.BASE_URL + "night.svg"))}
-              />
-            )}
+            {(["Personagens","Equipes","Imagens","Atlas"].includes(selected.kind)||selected.data.Imagem) && <Portrait entry={selected} detail/>}
             {Object.entries(selected.data).map(
               ([k, v]) =>
                 v && (
@@ -1082,7 +1075,7 @@ function Desk({ exit }: { exit: () => void }) {
                 ))}
               </>
             ) : page === 12 ? (
-              cards(all.filter((a) => !!a.data.Imagem))
+              cards(all.filter((a) => !!a.data.Imagem || ["Personagens","Equipes"].includes(a.kind)))
             ) : page === 13 ? (
               cards(all.filter((a) => a.kind === "Organizações"))
             ) : page === 14 ? (
