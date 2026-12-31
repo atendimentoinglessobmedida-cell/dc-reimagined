@@ -1,6 +1,9 @@
+import {selection} from "./selection";
 import {profiles,teams,catalog,biographies,legacies,events,careerDetails,historical} from "./atlas";
 import {snapshots,rulings,outcomes,archives} from "./continuity";
 export const families=[
+ ["Damian Wayne","Bruce Wayne e Talia","Filiação · Documento 08"],
+ ["Bruce Wayne Jr.","Bruce Wayne e Selina","Filiação · Documento 08"],
  ["Mar’i Grayson","Dick Grayson e Estelar","Nightstar · Documento 09"],
  ["Olivia Queen","Oliver Queen e Dinah Lance II","Filiação proposta · Canário III"],
  ["Christopher Kent","Família Kent","Acolhimento na infância · Documento 09"],
@@ -19,9 +22,10 @@ export const families=[
  ["Max Faraday","Jenny Faraday","Irmãos · Código da Criação"]
 ];
 const names:Record<string,string>={
+ "Rising Sun":"Sol Nascente","August General in Iron":"General de Ferro","Thunderlord":"Senhor do Trovão","Owlwoman":"Mulher-Coruja","Little Mermaid":"Pequena Sereia","Doll Man":"Darrell Dane","Human Bomb":"Roy Lincoln","Human Bomb II":"Andy Franklin","Lady Fantasma II":"Dee Tyler","Starman IV":"Jack Knight","Nightshade":"Sombra da Noite","Breach":"Tim Zanetti","Rex Stewart":"Warhawk","Static":"Super Choque","Americommando":"Tex Thomson","Firebrand":"Rod Reilly","Ray I":"Langford Terrill",
  "Capitão Átomo III":"Tim Zanetti","Lady Fantasma":"Sandra Knight","Bomba Humana":"Roy Lincoln","Homem-Boneco":"Darrell Dane","Musketeer":"André Chavard","Legionary":"Giovanni Rossi","Ranger":"William Taylor","Ray":"Langford Terrill","Air Wave":"Larry Jordan","Firebrand II":"Danette Reilly","Capitão Átomo":"Nathaniel Adam","Superboy":"Conner Kent","Bruce":"Bruce Wayne","Bruce Jr.":"Bruce Wayne Jr.","Azrael":"Jean-Paul Valley",Damian:"Damian Wayne",Dick:"Dick Grayson",Jason:"Jason Todd",Tim:"Tim Drake",Stephanie:"Stephanie Brown",Carrie:"Carrie Kelley",Barbara:"Barbara Gordon",
  "Kal-El":"Clark Kent",Conner:"Conner Kent",Christopher:"Christopher Kent",Jay:"Jay Garrick",Barry:"Barry Allen",Wally:"Wally West",Bart:"Bart Allen",Alan:"Alan Scott",Hal:"Hal Jordan",John:"John Stewart",Kyle:"Kyle Rayner",Jessica:"Jessica Cruz",
- Charles:"Charles McNider",Beth:"Beth Chapel",Pieter:"Pieter Cross",Mikaal:"Mikaal Tomas",David:"David Knight",Jack:"Jack Knight",Will:"Will Payton",Thom:"Thom Kallor",Billy:"Billy Batson",Freddy:"Freddy Freeman",Carter:"Carter Hall",Katar:"Katar Hol",Dan:"Dan Garret",Jaime:"Jaime Reyes",Rex:"Rex Tyler",Rick:"Rick Tyler",Oliver:"Oliver Queen","Dinah I":"Dinah Drake","Dinah II":"Dinah Lance",Olivia:"Olivia Queen",Renee:"Renee Montoya",Nightstar:"Mar’i Grayson","Oráculo II":"Tim Drake","Lady Marte":"M'gann",Superman:"Clark Kent",Marciano:"J’onn J’onzz",Shiera:"Shiera Hall",Pantera:"Ted Grant",Flash:"Jay Garrick","Canário Negro":"Dinah Drake","Átomo I":"Al Pratt",Fate:"Kent Nelson","Mulher-Gavião":"Shiera Hall","Gavião Negro":"Carter Hall","Besouro II":"Ted Kord",Questão:"Vic Sage",Oráculo:"Barbara Gordon","Batwoman II":"Kate Kane","Batwing II":"Luke Fox","Órfã":"Cassandra Cain","Dinah Lance II":"Dinah Lance","Terry":"Terry McGinnis","Max":"Max Gibson","Black Condor I":"Richard Grey Jr.","Ray I":"Langford Terrill","Air Wave I":"Larry Jordan","El Gaucho I":"Santiago Vargas","Musketeer I":"André Chavard","Ranger I":"William Taylor","Legionary I":"Giovanni Rossi"
+ Charles:"Charles McNider",Beth:"Beth Chapel",Pieter:"Pieter Cross",Mikaal:"Mikaal Tomas",David:"David Knight",Jack:"Jack Knight",Will:"Will Payton",Thom:"Thom Kallor",Billy:"Billy Batson",Freddy:"Freddy Freeman",Carter:"Carter Hall",Katar:"Katar Hol",Dan:"Dan Garret",Jaime:"Jaime Reyes",Rex:"Rex Tyler",Rick:"Rick Tyler",Oliver:"Oliver Queen","Dinah I":"Dinah Drake","Dinah II":"Dinah Lance",Olivia:"Olivia Queen",Renee:"Renee Montoya",Nightstar:"Mar’i Grayson","Oráculo II":"Tim Drake","Lady Marte":"M'gann",Superman:"Clark Kent",Marciano:"J’onn J’onzz",Shiera:"Shiera Hall",Pantera:"Ted Grant",Flash:"Jay Garrick","Canário Negro":"Dinah Drake","Átomo I":"Al Pratt",Fate:"Kent Nelson","Mulher-Gavião":"Shiera Hall","Gavião Negro":"Carter Hall","Besouro II":"Ted Kord",Questão:"Vic Sage",Oráculo:"Barbara Gordon","Batwoman II":"Kate Kane","Batwing II":"Luke Fox","Órfã":"Cassandra Cain","Dinah Lance II":"Dinah Lance","Terry":"Terry McGinnis","Max":"Max Gibson","Black Condor I":"Richard Grey Jr.","Air Wave I":"Larry Jordan","El Gaucho I":"Santiago Vargas","Musketeer I":"André Chavard","Ranger I":"William Taylor","Legionary I":"Giovanni Rossi"
 };
 const records=new Map<string,Set<string>>();
 function add(label:string,...facts:string[]){
@@ -31,6 +35,15 @@ function add(label:string,...facts:string[]){
  if(key!==label)row.add(label);
  for(const f of facts)if(f)row.add(f);
 }
+for(const [name,kind,note,source] of selection)add(name,kind+" · "+source,note);
+add("Tex Thomson","Senhor América → Americommando");
+add("Barbara Gordon","Batgirl · 1965–1976","Oráculo a partir de 1976","Aves de Rapina · 1981","Tim Drake assume Oráculo II após a morte de Barbara em 2016.");
+add("Bruce Wayne","Batman · 1958–1993","Cofundador externo da Liga em 1960","Idealizador dos Renegados em 1966","Fundador da Corporação Batman após a aposentadoria","O avatar digital preserva conhecimentos após a morte de Bruce.");
+add("Jason Todd","Robin II","Morte definitiva em 1989.");
+add("Apollo","Morte em 2023 · Documento 16");
+add("Cameron Scott","Capitão Átomo II · 2007–2014","Morte em 2014 · Documento 12");
+add("Nathaniel Adam","Capitão Átomo I · 1961–2006","Morte na Crise Infinita");
+add("Tim Zanetti","Traje integral azul com emblema orbital · 2015–2022");
 for(const [year,title,,members] of archives)for(const n of members.split(", "))add(n,title+" · "+year);
 for(const [name,role,date,text] of profiles)add(name,role,date,text);
 for(const [name,role,birth,start,end,death,text] of biographies)add(name,role,

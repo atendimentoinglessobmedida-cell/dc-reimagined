@@ -68,3 +68,13 @@ test("sagas, leitura revisada e consulta ao arquivo",async({page})=>{
  await page.locator("details.source summary").click();
  await expect(page.locator("details.source .revision")).toBeVisible();
 });
+test("catálogos de adaptação e baixas sem confirmação",async({page})=>{
+ await page.goto("http://127.0.0.1:4288/dc-reimagined/");
+ await page.getByRole("button",{name:"Enciclopédia",exact:true}).click();
+ await page.getByLabel("Categoria").selectOption("Propostas de adaptação");
+ await page.getByRole("searchbox").fill("Reino do Amanhã");
+ await expect(page.getByRole("status")).toHaveText("24 registros");
+ await page.getByLabel("Categoria").selectOption("Batalha de 2023");
+ await page.getByRole("searchbox").fill("Dick Grayson");
+ await expect(page.locator(".directory article")).toContainText("sem morte confirmada");
+});
