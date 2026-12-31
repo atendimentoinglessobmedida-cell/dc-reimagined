@@ -18,3 +18,7 @@ Fonte de verdade: diretrizes do autor de 31/12/2026. Substitui as versões anter
 14. Design: guia cronológico de histórias e fichas ilustradas. Consulta não comercial. Não utilizar DC Micro-Heroes Wiki como fonte visual.
 
 Datas específicas, regras de guerra, biografias, elenco e imagens ainda pendentes de aprovação. Não importar automaticamente o cânone anterior.
+
+## Segunda era heroica — cânone adicional
+
+A partir de 1957 começa a segunda era heroica. Arqueiro Verde é o primeiro herói dessa leva; Superman é seu grande inspirador. Batman e a segunda Mulher-Maravilha também surgem nesta era. Poucos anos antes ocorre uma caça às bruxas contra super-heróis, inspirada pelo macartismo e por Seduction of the Innocent (1954), de Fredric Wertham. Datas individuais e consequências institucionais ainda a definir. Não presumir que todos estreiam no mesmo ano.
