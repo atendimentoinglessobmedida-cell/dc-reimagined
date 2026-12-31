@@ -15,3 +15,12 @@ for(const width of [320,390,820,1440]){
   }
  });
 }
+test("genealogia, busca e retorno ao livro", async({page})=>{
+ await page.goto("http://127.0.0.1:4288/dc-reimagined/");
+ await page.getByRole("button",{name:"Enciclopédia",exact:true}).click();
+ await page.getByLabel("Categoria").selectOption("Genealogias");
+ await page.getByRole("searchbox").fill("mari grayson");
+ await expect(page.getByRole("status")).toHaveText("1 registro");
+ await page.getByRole("button",{name:"§ 9",exact:true}).click();
+ await expect(page.locator(".bookkicker")).toContainText("9/19");
+});
