@@ -25,3 +25,6 @@ A partir de 1957 começa a segunda era heroica. Arqueiro Verde é o primeiro her
 
 ## Organizações da primeira era — regra confirmada
 Durante a primeira era e a Segunda Guerra Mundial, somente Sociedade da Justiça (máximo 12 titulares) e Combatentes da Liberdade são equipes permanentes. Sete Soldados da Vitória, All-Star Squadron, Projeto M e Comando das Criaturas são designações de missões especiais, não equipes autônomas. Cada missão registra elenco nominal, organização de origem, objetivo, início, término e baixas; participação não altera automaticamente a titularidade. Esta regra substitui propostas anteriores de equipes separadas. As organizações posteriores previstas na Bíblia permanecem válidas.
+
+## Kara Zor-El e a Crise — cânone confirmado pelo autor
+Supergirl e Power Girl são a mesma Kara Zor-El. Na maturidade, Supergirl assume o nome Power Woman, com referência visual a Power Girl. Morre definitivamente na Crise, evento de escala espacial, não multiversal. Sem Terras paralelas, viagem temporal ou reboot. Ano 1985 e Antimonitor como ameaça cósmica são propostas editoriais ainda não aprovadas. Datas de chegada à Terra, estreia e mudança de identidade pendentes.
