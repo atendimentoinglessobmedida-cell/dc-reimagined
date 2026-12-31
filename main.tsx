@@ -47,6 +47,7 @@ import {
   type Entry,
 } from "./core";
 import "./style.css";
+import Bible from "./Bible";
 const { VITE_SUPABASE_URL: url, VITE_SUPABASE_PUBLISHABLE_KEY: key } =
   import.meta.env;
 const db =
@@ -101,7 +102,7 @@ function App() {
     });
     return () => sub?.data.subscription.unsubscribe();
   }, []);
-  if (publicMode) return <Desk exit={() => location.reload()} />;
+  if (publicMode) return <Bible />;
   if (ok)
     return (
       <Desk
