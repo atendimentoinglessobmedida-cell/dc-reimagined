@@ -28,3 +28,6 @@ Durante a primeira era e a Segunda Guerra Mundial, somente Sociedade da Justiça
 
 ## Kara Zor-El e a Crise — cânone confirmado pelo autor
 Supergirl e Power Girl são a mesma Kara Zor-El. Na maturidade, Supergirl assume o nome Power Woman, com referência visual a Power Girl. Morre definitivamente na Crise, evento de escala espacial, não multiversal. Sem Terras paralelas, viagem temporal ou reboot. Ano 1985 e Antimonitor como ameaça cósmica são propostas editoriais ainda não aprovadas. Datas de chegada à Terra, estreia e mudança de identidade pendentes.
+
+## Marciano — cânone confirmado
+J'onn J'onzz será conhecido exclusivamente como Marciano, nunca Caçador de Marte. A alteração vale retroativamente para toda a cronologia, fichas e escalações. Identidade civil John Jones e demais eventos permanecem inalterados.
