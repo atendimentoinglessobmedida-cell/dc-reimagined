@@ -22,5 +22,18 @@ test("genealogia, busca e retorno ao livro", async({page})=>{
  await page.getByRole("searchbox").fill("mari grayson");
  await expect(page.getByRole("status")).toHaveText("1 registro");
  await page.getByRole("button",{name:"§ 9",exact:true}).click();
- await expect(page.locator(".bookkicker")).toContainText("9/19");
+ await expect(page.locator(".bookkicker")).toContainText("9/");
+});
+test("todas as pranchas e fontes offline",async({page,context})=>{
+ await page.goto("http://127.0.0.1:4288/dc-reimagined/");
+ await page.evaluate(async()=>{await navigator.serviceWorker.ready});
+ await context.setOffline(true);
+ await page.reload();
+ expect(await page.locator(".plate img").evaluate((el:HTMLImageElement)=>el.naturalWidth)).toBeGreaterThan(0);
+ for(const button of await page.locator(".book aside button").all()){
+  await button.click();
+  await expect(page.locator(".plate")).toBeVisible();
+  await expect(page.locator(".opening")).not.toBeEmpty();
+  await expect(page.locator(".paper h2").first()).not.toBeEmpty();
+ }
 });

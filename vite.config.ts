@@ -7,6 +7,7 @@ import {createHash} from "node:crypto";
 export default defineConfig(({mode})=>({
   plugins:[tailwind(), mode==="pages" && {
     name:"atlas-offline",
+    transformIndexHtml:{order:"pre",handler:html=>html.replace("/main.tsx","/pages.tsx")},
     writeBundle({dir},bundle){
       if(!dir) throw Error("Diretório de saída ausente");
       const files=[...Object.keys(bundle).filter(f=>/\.(html|js|css|woff2?)$/.test(f)),

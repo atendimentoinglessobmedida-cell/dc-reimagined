@@ -35,3 +35,11 @@ html,body,#root{margin:0;width:100%;min-width:0} .atlas header{display:block;mar
 @media(max-width:900px){.atlas .grid,.atlas .book{grid-template-columns:minmax(0,1fr)}.atlas .book aside{position:static;max-height:14rem;overflow:auto}}
 @media(prefers-reduced-motion:reduce){.atlas *{transition:none!important;animation:none!important}}
 .atlas .directory select{background:#142337;color:white;padding:12px;max-width:100%}.atlas .directory label{display:inline-block;margin:8px;max-width:94%}.atlas .directory article p{color:inherit}
+.atlas .plate{margin:1.5em 0}
+.atlas .plate :is(img,svg){width:100%;display:block;max-height:340px;object-fit:cover;object-position:center 42%}
+.atlas .plate figcaption{font:13px/1.6 system-ui;color:#605440;margin-top:6px}
+.atlas .paper .opening{font-size:1.15em;line-height:1.55}
+.atlas .opening:first-letter{float:left;font:3em/.85 Georgia;color:#824421;margin:5px 7px 0 0}
+.atlas .paper .revision{border-left:4px solid #a36d37;padding:.7em;background:#efe5d3;font:16px/1.6 system-ui}
+.atlas .book aside button{white-space:normal;text-align:left;height:auto}
+@media print{.atlas header,.atlas nav,.atlas .book aside,.atlas .paper footer{display:none}.atlas .book{display:block}.atlas .paper{max-width:none;padding:0}.plate,tr{break-inside:avoid}}
