@@ -22,3 +22,6 @@ Datas específicas, regras de guerra, biografias, elenco e imagens ainda pendent
 ## Segunda era heroica — cânone adicional
 
 A partir de 1957 começa a segunda era heroica. Arqueiro Verde é o primeiro herói dessa leva; Superman é seu grande inspirador. Batman e a segunda Mulher-Maravilha também surgem nesta era. Poucos anos antes ocorre uma caça às bruxas contra super-heróis, inspirada pelo macartismo e por Seduction of the Innocent (1954), de Fredric Wertham. Datas individuais e consequências institucionais ainda a definir. Não presumir que todos estreiam no mesmo ano.
+
+## Organizações da primeira era — regra confirmada
+Durante a primeira era e a Segunda Guerra Mundial, somente Sociedade da Justiça (máximo 12 titulares) e Combatentes da Liberdade são equipes permanentes. Sete Soldados da Vitória, All-Star Squadron, Projeto M e Comando das Criaturas são designações de missões especiais, não equipes autônomas. Cada missão registra elenco nominal, organização de origem, objetivo, início, término e baixas; participação não altera automaticamente a titularidade. Esta regra substitui propostas anteriores de equipes separadas. As organizações posteriores previstas na Bíblia permanecem válidas.
