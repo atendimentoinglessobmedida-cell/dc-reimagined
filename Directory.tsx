@@ -1,33 +1,29 @@
+import {people,families,uniforms,normalize,related} from "./people";
 import {useState} from "react";
-import {profiles,biographies,teams,legacies,careerDetails,catalog,historical,chapters,events} from "./atlas";
+import {biographies,teams,legacies,catalog,historical,chapters,events} from "./atlas";
 
-import {rulings,snapshots,outcomes} from "./continuity";
+import {rulings,snapshots,outcomes,archives} from "./continuity";
 const groups:Record<string,string[][]>={
  "Continuidade":rulings.map(([name,role,source,text])=>[name,role,text,"Fontes · "+source]),
  "Formações históricas":snapshots.map(([year,name,source,names])=>[name,String(year),names.join(" · "),"Documento "+source]),
+ "Equipes e missões":archives.map(([year,title,text,members])=>[title,String(year),text,members]),
  "Destinos":outcomes,
- Personagens:profiles.map(([name,role,year,text])=>[name,role,year,text]),
+ Personagens:people,
  "Biografias propostas":biographies.map(([name,role,b,s,e,d,text])=>[name,role,
    "Nascimento "+b+" · Estreia "+s+(e?" · Fim de atuação "+e:"")+(d?" · Morte "+d:""),text]),
  Equipes:teams,
  Legados:legacies,
- Genealogias:[
-  ["Mar’i Grayson","Dick Grayson e Estelar","Nightstar · Capítulo 09"],
-  ["Olivia Queen","Oliver Queen e Dinah Lance II","Filiação proposta · Canário III"],
-  ["Christopher Kent","Família Kent","Acolhimento na infância · Capítulo 09"],
-  ["Jonathan Kent","Conner Kent","Paternidade proposta · Capítulo 09"],
-  ["Helena Wayne","Bruce Wayne Jr.","Filiação proposta · Capítulo 12"]
- ],
- Uniformes:Object.entries(careerDetails).map(([name,d])=>[name,d.aliases.join(" → "),...d.costumes]),
+ Genealogias:families,
+ Uniformes:uniforms,
  "Era pré-heroica":historical.flatMap(([era,,,,people])=>people.map(([year,name,text])=>[name,era,String(year),text])),
  ...Object.fromEntries(catalog),
  Cronologia:events.map(([year,name,text])=>[name,year,text])
 };
-const normalize=(s:string)=>s.normalize("NFD").replace(/[\u0300-\u036f’']/g,"").toLowerCase();
 const entries=Object.entries(groups).flatMap(([group,rows])=>rows.map(row=>({group,row,key:normalize(row.join(" "))})))
  .sort((a,b)=>a.row[0].localeCompare(b.row[0],"pt-BR"));
 export default function Directory({open}:{open:(n:number)=>void}){
  const [group,choose]=useState("");
+ const [limit,show]=useState(36);
  const [query,search]=useState("");
  const term=normalize(query.trim());
  const hits=entries.filter(e=>(!group||e.group===group)&&e.key.includes(term));
@@ -39,8 +35,14 @@ export default function Directory({open}:{open:(n:number)=>void}){
  <p role="status">{hits.length} {hits.length===1?"registro":"registros"}</p>
  {term.length>=3&&<div>Ocorrências no livro {chapters.map(([id,text],i)=>normalize(text).includes(term)&&
  <button key={id} onClick={()=>open(i)}>§ {i+1}</button>)}</div>}
- <div className="grid">{hits.map(({group,row:[name,...info]},i)=>
+ <div className="grid">{hits.slice(0,limit).map(({group,row:[name,...info]},i)=>
  <article key={i}><small>{group}</small><h3>{name}</h3>{info.map((s,j)=><p key={j}>{s}</p>)}
+ {group==="Personagens"&&<References name={name}/>}
  {group!=="Cronologia"&&<button onClick={()=>{choose("");search(name)}}>Buscar relações com {name}</button>}</article>)}</div>
+ {hits.length>limit&&<button onClick={()=>show(limit+36)}>Mostrar mais registros</button>}
  </section>
+}
+function References({name}:{name:string}){
+ const rows=related(name);
+ return rows.length?<details><summary>Menções na cronologia ({rows.length})</summary>{rows.map(([y,title,text],i)=><p key={i}><strong>{y} · {title}</strong> {text}</p>)}</details>:null;
 }

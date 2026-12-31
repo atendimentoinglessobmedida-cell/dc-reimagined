@@ -37,3 +37,12 @@ test("todas as pranchas e fontes offline",async({page,context})=>{
   await expect(page.locator(".paper h2").first()).not.toBeEmpty();
  }
 });
+test("índice de missões e identidade civil",async({page})=>{
+ await page.goto("http://127.0.0.1:4288/dc-reimagined/");
+ await page.getByRole("button",{name:"Enciclopédia",exact:true}).click();
+ await page.getByLabel("Categoria").selectOption("Personagens");
+ await page.getByRole("searchbox").fill("Vincent Velcoro");
+ await expect(page.locator(".directory article")).toContainText("Comando das Criaturas");
+ await page.getByRole("searchbox").fill("Kara Zor-El");
+ await expect(page.getByRole("heading",{name:"Kara Zor-El"})).toBeVisible();
+});

@@ -33,3 +33,25 @@ export const snapshots:[number,string,string,string[]][]=[
 ];
 export const outcomes=Array.from(chapters[17][1].matchAll(/^- (\d{4}) — (.+?) — (.+)$/gm),([,year,name,cause])=>[name,year,cause,"Documento 18 · Datas adicionais propostas"]);
 
+export const archives:[number,string,string,string][]=[
+ [1940,"Sete Soldados da Vitória","Resgate e inteligência. Sem baixas.","Lee Travis, Greg Saunders, Wing, Clock, Spider, Face, Miss Fury"],
+ [1941,"Combatentes da Liberdade","Comando operacional do Sargento Aço. Tio Sam representa a organização.","Tio Sam, Sargento Aço, Lady Fantasma, Bomba Humana, Homem-Boneco, Spy Smasher, Bulletman, Bulletgirl, Americommando, Guardião, Robotman I, Midnight"],
+ [1942,"Projeto M","Missão especial. Objetivo e baixas individuais sem confirmação.","Sargento Aço, Mazursky, Robert Crane, Roy Lincoln, Matthew Shrieve"],
+ [1943,"Comando das Criaturas","Resgate e contenção. Vincent Velcoro morreu durante a missão.","Matthew Shrieve, Warren Griffith, Vincent Velcoro, Elliot Taylor, Myrna Rhodes, G.I. Robot"],
+ [1944,"All-Star Squadron","Proteção civil. Wing, Liberator e Captain Battle morreram.","Hipólita, Lee Travis, Greg Saunders, Charles McNider, Lady Fantasma, Spy Smasher, Americommando, Guardião, Miss Fury, Woman in Red, Sir Justin, Captain Battle, Liberator, Wing"],
+ [1962,"Guardiões Globais","Primeira formação da ONU.","Blackhawk, Green Turtle, Flame, Daredevil, Musketeer, Ranger, Legionary, Bushmaster"],
+ [1964,"Titãs","Retomada da Corporação Infinito. Pantera e Átomo I são mentores.","Pantera, Átomo I, Dick Grayson, Speedy, Kid Flash, Garth, Troia, Kara Zor-El"],
+ [1972,"Xeque-Mate","Divisão da Aliança da Justiça.","Sargento Aço, Harry Stein, King Faraday, Amanda Waller"],
+ [1975,"Liga Europa","Embaixada de Paris.","Capitão Átomo, Homem-Animal, Cavaleiro II, Sombra da Noite, Fate II, Beth Chapel, Mosqueteiro II, Godiva"],
+ [1978,"Liga África","Embaixada regional.","Vixen, Amazing-Man II, Impala, Doutor Névoa, Senhor Incrível II, Freedom Beast, Isis, Tigre de Bronze"],
+ [1979,"Liga China","Embaixada regional.","Médico Perfeito, General de Ferro, Arqueiro Celestial, Senhor do Trovão, Jade, Judomaster II, Samurai, Sol Nascente"],
+ [1980,"Team 7","Missão com exposição ao fator Gen.","John Lynch, Cole Cash, Michael Cray, Marc Slayton, Jackson Dane, Alex Fairchild, Stephen Callahan, Philip Chang"],
+ [1981,"WildC.A.T.s","Jacob Marlowe reúne a equipe contra Helspont.","Jacob Marlowe, Zealot, Grifter, Spartan, Maul, Voodoo, Warblade, Void"],
+ [1986,"Stormwatch","Força orbital sob Bendix.","Battalion, Diva, Fuji, Hellstrike, Winter, Stratos, Cannon"],
+ [1987,"Esquadrão Suicida","Operação de Amanda Waller.","Flag Jr., Pistoleiro, Bumerangue, Vertigo, Magia, Plastique, Nevasca, Multiplex"],
+ [1987,"Wetworks","Combate às facções vampíricas.","Jackson Dane, Grail, Mother One, Pilgrim, Jester, Dozer, Crossbones"],
+ [1997,"Justiça Jovem","Cyborg e Troia orientam a turma.","Cyborg, Troia, Tim Drake, Superboy, Bart Allen, Amazona, Segredo, Flechette"],
+ [1999,"Planetary","Investigação dos Four.","Elijah Snow, Jakita Wagner, Drummer"],
+ [2002,"Gen13","Sobreviventes do experimento. Transferências graduais para a Justiça Jovem.","Fairchild, Grunge, Freefall, Rainmaker, Burnout"],
+ [2021,"Batalhão da Justiça","Força federal apoiada por Lex Luthor. Relação parcial.","Magog, Capitão Átomo III, Alloy, Pacificador II, Judomaster II"]
+];
