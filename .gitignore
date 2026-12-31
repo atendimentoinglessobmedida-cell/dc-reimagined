@@ -4,3 +4,4 @@ dist
 test-results
 private/
 local-dist
+login-dist

@@ -7,7 +7,7 @@ import {
   timingSafeEqual,
   createHash,
 } from "node:crypto";
-import { extname, resolve } from "node:path";
+import { extname, resolve, sep } from "node:path";
 process.umask(0o077);
 const root = process.env.ARCHIVE_TEST_ROOT || "private";
 mkdirSync(root, { recursive: true });
@@ -102,7 +102,7 @@ createServer(async (req, res) => {
         "local-dist",
         "." + (req.url === "/" ? "/index.html" : req.url),
       );
-      if (!path.startsWith(resolve("local-dist") + "/")) return fail();
+      if (!path.startsWith(resolve("local-dist") + sep)) return fail();
       const type = {
         ".webmanifest": "application/manifest+json",
         ".html": "text/html",
