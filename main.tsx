@@ -92,7 +92,7 @@ function Brand() {
 }
 function App() {
   const [ok, auth] = use(false),
-    [msg, say] = useState(""),
+    [msg, say] = use(""),
     [show, toggle] = use(false),
     [busy, wait] = use(false);
   useEffect(() => {
@@ -260,7 +260,7 @@ const wikiTeams: Record<string,string> = {"Sociedade da Justiça":"Justice Socie
 const pic = (e: Entry) => e.data.Imagem || microImages[e.name] || (import.meta.env.BASE_URL + "night.svg");
 const portraitCache = new Map<string,Promise<string>>();
 function Portrait({entry,detail=false}:{entry:Entry;detail?:boolean}) {
- const [src,setSrc]=useState(pic(entry)); const [credit,setCredit]=use("");
+ const [src,setSrc]=use(pic(entry)); const [credit,setCredit]=use("");
  useEffect(()=>{let alive=true;setSrc(pic(entry));setCredit("");if(entry.data.Imagem)return;const refs=entry.data.Referências||"";const match=String(refs).match(/https:\/\/en\.wikipedia\.org\/wiki\/([^\s#]+)/);const title=wikiTeams[entry.name]||(match&&!match[1].includes("Project_Superpowers")?decodeURIComponent(match[1]):entry.name+" (comics)");if(!portraitCache.has(title)){portraitCache.set(title,fetch("https://en.wikipedia.org/w/api.php?origin=*&action=query&format=json&redirects=1&prop=pageimages&pithumbsize=360&pilicense=free&titles="+encodeURIComponent(title)).then(r=>r.json()).then(j=>{const p:any=Object.values(j.query?.pages||{})[0];return p?.thumbnail?.source||""}).catch(()=>""))}portraitCache.get(title)?.then(url=>{if(alive&&url){setSrc(url);setCredit("Wikimedia · "+title)}});return()=>{alive=false}},[entry.id,entry.name,entry.data.Imagem]);
  return <div className="portrait-media"><img className={detail?"max-h-96":""} loading="lazy" alt={entry.name} src={src} onError={()=>setSrc(import.meta.env.BASE_URL+"night.svg")} style={{objectFit:"contain",width:"100%"}}/>{detail&&<small>{credit||(src===microImages[entry.name]?"Micro-heróis · Jérôme Galica":src.endsWith("night.svg")?"Imagem ainda não localizada":"Imagem de referência")}</small>}</div>;
 }
