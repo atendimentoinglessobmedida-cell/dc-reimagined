@@ -1,0 +1,20 @@
+# DC Reimagined — reinício editorial
+
+Fonte de verdade: diretrizes do autor de 31/12/2026. Substitui as versões anteriores.
+
+1. Hipólita é a primeira heroína, Mulher-Maravilha na Primeira Guerra Mundial; outros surgem depois.
+2. Envelhecimento real; alienígenas podem envelhecer mais lentamente; amazonas têm o envelhecimento mais lento.
+3. Incorporar DC, Fawcett, Quality, All-Star, WildStorm, Charlton e personagens de domínio público utilizados em Project Superpowers da Dynamite.
+4. Internacionalizar origens sobretudo de heróis menos conhecidos.
+5. Preservar acontecimentos históricos reais e adaptar eventos canônicos DC sem reboot, multiverso ou viagem temporal. Regras das guerras mundiais ainda a definir.
+6. Sociedade da Justiça e Liga da Justiça são a mesma equipe, mudança de nome representa ruptura com governos; máximo de 12 membros.
+7. Corporação Infinito, Titãs e Justiça Jovem são fases da mesma equipe juvenil; dois mentores acima de 30 anos e demais jovens, com progressão para grupos da Liga.
+8. Combatentes da Liberdade e Aliança da Justiça são estrutura governamental; Esquadrão Suicida e Xeque-Mate são subdivisões posteriores.
+9. Renegados são subdivisão secreta da Liga fundada por Batman, inicialmente liderada por Arqueiro Verde e Canário Negro II; Aves de Rapina é subgrupo posterior.
+10. Guardiões Globais respondem à ONU; Liga cria embaixadas e subequipes na Europa, China, África e Brasil.
+11. Após aposentar-se, Batman funda Corporação Batman, com agentes pelo mundo.
+12. Casamentos, filhos, aposentadorias, mortes definitivas; descendentes podem ou não ser heróis ou vilões.
+13. Personagens do multiverso podem ser adaptados à Terra única; referências: A Nova História do Universo DC, DC Gerações e Reino do Amanhã.
+14. Design: guia cronológico de histórias e fichas ilustradas. Consulta não comercial. Não utilizar DC Micro-Heroes Wiki como fonte visual.
+
+Datas específicas, regras de guerra, biografias, elenco e imagens ainda pendentes de aprovação. Não importar automaticamente o cânone anterior.
