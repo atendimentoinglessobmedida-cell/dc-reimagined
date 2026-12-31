@@ -22,3 +22,6 @@ Auditar acervo externo, datas de nascimento faltantes, idades dos mentores, coer
 
 ## Correções de nacionalidade confirmadas pelo autor
 Jester (Chuck Lane): belga. Tarântula (Jonathan Law): francês. Abelha Negra: alemão; identidade civil e distinção de Abelha Vermelha (Rick Raleigh) pendentes de confirmação. Estas nacionalidades prevalecem sobre propostas anteriores. Jester mantém estreia em 1939 e aposentadoria em 1945; Tarântula mantém estreia em 1940.
+
+## Correção definitiva
+Abelha Negra era erro de nome: Abelha Vermelha (Red Bee), alemão antinazista, Richard Reilich, substitui Rick Raleigh; morte em 1942 mantida. Jester: Charles Lambert (Bélgica), aposentado 1945. Tarântula: Jean Laurent (França). Adaptar nomes civis dos personagens internacionalizados à cultura local. Nomes escolhidos editorialmente.
