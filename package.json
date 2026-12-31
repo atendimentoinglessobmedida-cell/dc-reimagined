@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "vitest run core.test.ts",
+    "test": "vitest run core.test.ts atlas.test.ts",
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "e2e": "playwright test browser.spec.ts",
