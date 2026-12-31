@@ -34,3 +34,4 @@ html,body,#root{margin:0;width:100%;min-width:0} .atlas header{display:block;mar
 .atlas nav,.atlas footer{flex-wrap:wrap}
 @media(max-width:900px){.atlas .grid,.atlas .book{grid-template-columns:minmax(0,1fr)}.atlas .book aside{position:static;max-height:14rem;overflow:auto}}
 @media(prefers-reduced-motion:reduce){.atlas *{transition:none!important;animation:none!important}}
+.atlas .directory select{background:#142337;color:white;padding:12px;max-width:100%}.atlas .directory label{display:inline-block;margin:8px;max-width:94%}.atlas .directory article p{color:inherit}
