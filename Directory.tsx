@@ -1,3 +1,4 @@
+import {edition} from "./edicao";
 import Suit from "./Suit";
 import {people,families,uniforms,normalize,related} from "./people";
 import {useState} from "react";
@@ -34,7 +35,7 @@ export default function Directory({open}:{open:(n:number)=>void}){
  <label>Categoria <select value={group} onChange={e=>choose(e.target.value)}>
  <option value="">Todas</option>{Object.keys(groups).map(g=><option key={g}>{g}</option>)}</select></label>
  <p role="status">{hits.length} {hits.length===1?"registro":"registros"}</p>
- {term.length>=3&&<div>Ocorrências no livro {chapters.map(([id,text],i)=>normalize(text).includes(term)&&
+ {term.length>=3&&<div>Ocorrências no livro e nos manuscritos {chapters.map(([id,text],i)=>normalize(text+" "+edition[i].join(" ")).includes(term)&&
  <button key={id} onClick={()=>open(i)}>§ {i+1}</button>)}</div>}
  <div className="grid">{hits.slice(0,limit).map(({group,row:[name,...info]},i)=>
  <article key={i}><small>{group}</small><h3>{name}</h3>{name==="Tim Zanetti"&&["Uniformes","Personagens"].includes(group)&&<Suit/>}{info.map((s,j)=><p key={j}>{s}</p>)}

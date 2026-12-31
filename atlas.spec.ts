@@ -58,3 +58,13 @@ test("uniforme de Tim Zanetti acessível sem conexão",async({page,context})=>{
  await expect(image).toBeVisible();
  await expect.poll(()=>image.evaluate((img:HTMLImageElement)=>img.naturalWidth)).toBeGreaterThan(0);
 });
+test("sagas, leitura revisada e consulta ao arquivo",async({page})=>{
+ await page.goto("http://127.0.0.1:4288/dc-reimagined/");
+ await page.getByRole("button",{name:"Sagas",exact:true}).click();
+ await page.getByRole("searchbox").fill("Metal");
+ await page.getByRole("button",{name:/Ler O preço/}).first().click();
+ await expect(page.locator(".paper")).toContainText("Tim Zanetti");
+ await expect(page.locator("details.source")).not.toHaveAttribute("open","");
+ await page.locator("details.source summary").click();
+ await expect(page.locator("details.source .revision")).toBeVisible();
+});

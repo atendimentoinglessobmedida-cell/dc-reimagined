@@ -53,8 +53,18 @@ test("fichas individuais, famílias e trajes",()=>{
 });
 test("Tim Zanetti é o terceiro Capitão Átomo, distinto de Ryan Choi",()=>{
  expect(legacies.find(r=>r[0]==="Capitão Átomo")?.[1]).toContain("Tim Zanetti");
+ expect(chapters[11][1]).not.toContain("identidade pendente");
  expect(people.filter(r=>r[0]==="Tim Zanetti")).toHaveLength(1);
  expect(people.find(r=>r[0]==="Tim Zanetti")?.join(" ")).toContain("Breach");
  expect(people.find(r=>r[0]==="Ryan Choi")?.join(" ")).not.toContain("Capitão Átomo");
  for(const year of ["2015","2021","2022"])expect(events.some(([y,,text])=>y===year&&text.includes("Tim Zanetti"))).toBe(true);
+});
+import {arcs,chronology,edition} from "./edicao";
+test("cobertura integral dos documentos, eventos e sagas",()=>{
+ expect(edition.length).toBe(chapters.length);
+ expect(chronology.flat().length).toBe(events.length);
+ expect(arcs).toHaveLength(31);
+ const missing=arcs.filter(a=>!events.some(e=>e[0]===a.year&&e[1]===a.title));
+ expect(missing).toEqual([]);
+ expect(edition.flat().join(" ")).not.toMatch(/Jason retorna|Caçador de Marte|Doutor Meia-Noite|Doutor Destino/);
 });

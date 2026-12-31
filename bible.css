@@ -43,3 +43,11 @@ html,body,#root{margin:0;width:100%;min-width:0} .atlas header{display:block;mar
 .atlas .paper .revision{border-left:4px solid #a36d37;padding:.7em;background:#efe5d3;font:16px/1.6 system-ui}
 .atlas .book aside button{white-space:normal;text-align:left;height:auto}
 @media print{.atlas header,.atlas nav,.atlas .book aside,.atlas .paper footer{display:none}.atlas .book{display:block}.atlas .paper{max-width:none;padding:0}.plate,tr{break-inside:avoid}}
+.atlas .paper details{margin:1.4em 0;border-top:1px solid #9d9078;padding:.45em 0}
+.atlas summary{cursor:pointer;padding:12px 0;line-height:1.5;font-weight:700}
+.atlas .paper summary{color:#344664}
+.atlas .paper figure img{max-height:540px;object-fit:contain}
+.atlas .paper figure{margin:1.6em auto;text-align:center}
+.atlas .paper figcaption{font:14px/1.6 system-ui;color:#584936}
+.atlas .paper .source[open]{background:#f0e8d9;padding:1em}
+@media print{.atlas .paper details{display:none}}
