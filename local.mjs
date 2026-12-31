@@ -93,7 +93,7 @@ createServer(async (req, res) => {
   res.setHeader("Referrer-Policy", "no-referrer");
   res.setHeader(
     "Content-Security-Policy",
-    "default-src 'self'; img-src 'self' https: data:; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'",
+    "default-src 'self'; connect-src 'self' https://en.wikipedia.org; img-src 'self' https: data:; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'",
   );
   if (req.headers.host !== host) return fail();
   try {

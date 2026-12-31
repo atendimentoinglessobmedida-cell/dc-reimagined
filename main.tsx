@@ -15,7 +15,7 @@ import {
   Network,
   Swords,
   Landmark,
-  Map,
+  Map as MapIcon,
   Settings,
   Search,
   LockKeyhole,
@@ -245,7 +245,7 @@ const icons = [
   Network,
   Swords,
   Landmark,
-  Map,
+  MapIcon,
   Settings,
   BookOpen,
   GitCompare,
@@ -600,6 +600,18 @@ function Desk({ exit }: { exit: () => void }) {
             value={v}
             onChange={(ev) => change(ev.target.value)}
           />
+        ) : k === "Imagem" ? (
+          <>
+            <input
+              type="url"
+              placeholder="https://endereço-da-imagem"
+              value={v}
+              onChange={(ev) => change(ev.target.value.trim())}
+            />
+            {v.startsWith("https://") && (
+              <img key={v} src={v} alt="Prévia da imagem" className="max-h-48" />
+            )}
+          </>
         ) : (
           <textarea value={v} onChange={(ev) => change(ev.target.value)} />
         )}

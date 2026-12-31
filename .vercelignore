@@ -1,8 +1,0 @@
-private/
-.env*
-*.sql
-propostas.json
-local-dist/
-test-results/
-pesquisa.json
-era-ouro.json
