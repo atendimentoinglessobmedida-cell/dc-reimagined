@@ -1,3 +1,4 @@
+import Suit from "./Suit";
 import {people,families,uniforms,normalize,related} from "./people";
 import {useState} from "react";
 import {biographies,teams,legacies,catalog,historical,chapters,events} from "./atlas";
@@ -36,7 +37,7 @@ export default function Directory({open}:{open:(n:number)=>void}){
  {term.length>=3&&<div>Ocorrências no livro {chapters.map(([id,text],i)=>normalize(text).includes(term)&&
  <button key={id} onClick={()=>open(i)}>§ {i+1}</button>)}</div>}
  <div className="grid">{hits.slice(0,limit).map(({group,row:[name,...info]},i)=>
- <article key={i}><small>{group}</small><h3>{name}</h3>{info.map((s,j)=><p key={j}>{s}</p>)}
+ <article key={i}><small>{group}</small><h3>{name}</h3>{name==="Tim Zanetti"&&["Uniformes","Personagens"].includes(group)&&<Suit/>}{info.map((s,j)=><p key={j}>{s}</p>)}
  {group==="Personagens"&&<References name={name}/>}
  {group!=="Cronologia"&&<button onClick={()=>{choose("");search(name)}}>Buscar relações com {name}</button>}</article>)}</div>
  {hits.length>limit&&<button onClick={()=>show(limit+36)}>Mostrar mais registros</button>}

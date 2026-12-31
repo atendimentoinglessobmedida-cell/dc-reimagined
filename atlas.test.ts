@@ -51,3 +51,10 @@ test("fichas individuais, famílias e trajes",()=>{
  for(const [name] of families)expect(ids).toContain(name);
  for(const [name] of uniforms)expect(ids).toContain(name);
 });
+test("Tim Zanetti é o terceiro Capitão Átomo, distinto de Ryan Choi",()=>{
+ expect(legacies.find(r=>r[0]==="Capitão Átomo")?.[1]).toContain("Tim Zanetti");
+ expect(people.filter(r=>r[0]==="Tim Zanetti")).toHaveLength(1);
+ expect(people.find(r=>r[0]==="Tim Zanetti")?.join(" ")).toContain("Breach");
+ expect(people.find(r=>r[0]==="Ryan Choi")?.join(" ")).not.toContain("Capitão Átomo");
+ for(const year of ["2015","2021","2022"])expect(events.some(([y,,text])=>y===year&&text.includes("Tim Zanetti"))).toBe(true);
+});

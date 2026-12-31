@@ -46,3 +46,15 @@ test("índice de missões e identidade civil",async({page})=>{
  await page.getByRole("searchbox").fill("Kara Zor-El");
  await expect(page.getByRole("heading",{name:"Kara Zor-El"})).toBeVisible();
 });
+test("uniforme de Tim Zanetti acessível sem conexão",async({page,context})=>{
+ await page.goto("http://127.0.0.1:4288/dc-reimagined/");
+ await page.evaluate(async()=>{await navigator.serviceWorker.ready});
+ await context.setOffline(true);
+ await page.reload();
+ await page.getByRole("button",{name:"Enciclopédia",exact:true}).click();
+ await page.getByLabel("Categoria").selectOption("Personagens");
+ await page.getByRole("searchbox").fill("Breach");
+ const image=page.getByAltText(/Tim Zanetti em uniforme/);
+ await expect(image).toBeVisible();
+ await expect.poll(()=>image.evaluate((img:HTMLImageElement)=>img.naturalWidth)).toBeGreaterThan(0);
+});

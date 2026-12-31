@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+<title>Tim Zanetti · estudo de uniforme do Capitão Átomo III</title>
+<defs>
+<radialGradient id="bg"><stop stop-color="#4786ac"/><stop offset="1" stop-color="#091728"/></radialGradient>
+<linearGradient id="s"><stop stop-color="#122745"/><stop offset=".35" stop-color="#3170a4"/><stop offset=".8" stop-color="#153761"/><stop offset="1" stop-color="#0a1733"/></linearGradient>
+<linearGradient id="face"><stop stop-color="#bffbff"/><stop offset=".42" stop-color="#55ceff"/><stop offset="1" stop-color="#1269ae"/></linearGradient>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>
+<g id="half" stroke="#69d8ff" stroke-width="1.4" stroke-linejoin="round">
+<path fill="url(#s)" d="M169 119L130 132Q108 140 106 168L99 203L84 240L78 300L99 306L122 252L136 223L148 179Z"/>
+<path fill="#102844" d="M82 257L113 269L100 300L103 320L96 331L91 323L85 337L71 327L72 301Z"/>
+<path fill="url(#s)" d="M200 299L152 291Q135 338 143 384L139 420Q123 454 131 493L127 529L105 550L106 563L155 563L164 551L164 524L179 446L183 409L200 335"/>
+<path fill="#0c2441" d="M139 420L155 432L181 418L164 524L164 551L155 563H106L105 550L127 529L131 493Q124 457 139 420Z"/>
+<path fill="none" stroke-width="4" d="M135 155L116 212L100 255M159 311L155 392L164 410M157 445L142 520"/>
+<path fill="none" d="M107 166L134 174M102 193L126 202M86 273L107 280M134 460L171 473M132 470L169 483M128 527L163 534"/>
+</g>
+<g id="orbit" fill="none" stroke="#bbfaff" stroke-width="2"><ellipse rx="32" ry="12"/><ellipse rx="32" ry="12" transform="rotate(60)"/><ellipse rx="32" ry="12" transform="rotate(-60)"/><circle r="5" fill="#fff"/></g>
+</defs>
+<rect width="400" height="600" fill="url(#bg)"/>
+<g fill="none" stroke="#92ddff" opacity=".28"><circle cx="200" cy="180" r="156"/><circle cx="200" cy="180" r="139"/><path d="M28 180H372M200 14V580"/></g>
+<ellipse cx="199" cy="565" rx="130" ry="10" fill="#081324"/>
+<use href="#half"/><use href="#half" transform="translate(400) scale(-1 1)"/>
+<path fill="url(#s)" stroke="#8dedff" stroke-width="2" d="M175 101H225L229 119L269 132L256 199L240 242L251 299L200 336L149 299L160 242L144 199L131 132L171 119Z"/>
+<path fill="#0c2646" stroke="#57dafa" d="M132 133L170 120L200 135L230 120L268 133L260 167L200 204L140 167ZM154 263L200 277L246 263L249 284L200 301L151 284Z"/>
+<path fill="none" stroke="#71eaff" stroke-width="3" d="M136 149L200 183L264 149M151 203L184 230L183 262M249 203L216 230L217 262"/>
+<path fill="url(#face)" stroke="#b9fbff" d="M174 80Q168 46 200 44Q232 46 226 80L221 98L208 111H192L179 98Z"/>
+<path fill="#237cb4" d="M201 70L221 74L214 94L204 103L210 90L201 87Z"/>
+<path fill="white" d="M180 75L195 78L190 81L182 79ZM220 75L205 78L210 81L218 79Z"/>
+<path fill="none" stroke="#10538b" stroke-width="2" d="M201 79L197 88H202M192 96H208"/>
+<g transform="translate(200 182)"><use href="#orbit" filter="url(#glow)"/><use href="#orbit"/></g>
+</svg>
