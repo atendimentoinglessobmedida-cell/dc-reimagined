@@ -20,7 +20,7 @@ Correções da cronologia pública:
 - 2008 — Final Orbit — Parasitas daemonitas devastam SkyWatch; Stormwatch suspensa. King, Flint e Synergy sobrevivem; demais perdas a validar. Adaptação de WildC.A.T.s/Aliens.
 - 2009 — Number of the Beast — Armageddon e Revelations revelam supersoldados históricos em suspensão e previsão científica de desastre, preparando World's End.
 - 2010 — World’s End — Catástrofe regional; Tao trai aliados, Synergy morre, Spartan destruído, Bendix preso. Miranda Zero e Aleph coordenam Global Frequency.
-- 2015 — Cadmus — Galatea, Long Shadow, Wind Dragon, Juice, Shifter e Downpour são produtos de Cadmus. Long Shadow denuncia experimentos; Capitão Átomo III estreia.
+- 2015 — Cadmus — Galatea, Long Shadow, Wind Dragon, Juice, Shifter e Downpour são produtos de Cadmus. Long Shadow denuncia experimentos; Tim Zanetti, antes Breach, estreia como Capitão Átomo III.
 - 2017 — Metal — Barbatos e metais exóticos ameaçam infraestrutura; Damian recebe auxílio de pesquisadores de Khufu. Deus Gavião só estreia em 2020.
 - 2020 — Batalhão da Justiça — Luthor prepara programa de controle metahumano; Magog assume comando em 2021. Deus Gavião estreia. Pieter Cross aposenta-se.
 - 2024 — A nova Liga — Christopher, Núbia, Damian, Bart, Jessica, Khalid, Lady Marte, Freddy, Olivia, Nightstar, Vixen e Jaime. Renegados dissolvidos; sobreviventes redistribuídos. Diana e Kal-El retiram-se.
@@ -35,4 +35,4 @@ Correções da cronologia pública:
 - Verificar composição anual das equipes e exclusividade de transferências.
 - Verificar origens WildStorm em fontes primárias; datas adaptadas não são datas de publicação.
 - Distinguir Midnight (Quality) de Meia-Noite (McNider).
-- Confirmar identidade do Capitão Átomo III e sucessora de Meia-Noite.
+- Confirmar a sucessão de Meia-Noite.

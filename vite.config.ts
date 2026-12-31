@@ -11,7 +11,7 @@ export default defineConfig(({mode})=>({
     writeBundle({dir},bundle){
       if(!dir) throw Error("Diretório de saída ausente");
       const files=[...Object.keys(bundle).filter(f=>/\.(html|js|css|woff2?)$/.test(f)),
-        "192.png","512.png","manifest.webmanifest","night.svg"];
+        "192.png","512.png","manifest.webmanifest","night.svg","zanetti.svg"];
       const hash=createHash("sha256");
       for(const f of files) hash.update(f).update(readFileSync(join(dir,f)));
       writeFileSync(join(dir,"sw.js"),

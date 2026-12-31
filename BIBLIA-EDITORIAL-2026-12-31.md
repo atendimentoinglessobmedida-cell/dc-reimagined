@@ -49,3 +49,7 @@ Authority é a principal força metahumana governamental americana após Reino d
 
 ## Nomenclatura
 O manto de Kent Nelson e seus sucessores é Fate, sem Doctor ou Doutor. Meia-Noite também não usa Doutor.
+
+## Capitão Átomo III — decisão autoral posterior
+
+Tim Zanetti, antes conhecido como Breach, é o Capitão Átomo III. A referência visual é o Doutor Manhattan de Watchmen, com o corpo coberto por um uniforme. A referência é exclusivamente estética. A estreia como Capitão Átomo em 2015 e a morte no Kansas em 2022 seguem a cronologia adaptada. Ryan Choi é Átomo III, de uma linhagem distinta.

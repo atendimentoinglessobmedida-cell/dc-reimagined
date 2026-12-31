@@ -9,7 +9,7 @@ export const rulings=[
  ["Arthur Curry","Aquaman I → Rei Arthur","11, 18","Deixa o manto em 1998. Reina com Mera e permanece fora de Reino do Amanhã. Garth morre em 2011 na guerra entre atlantes e amazonas. Jackson Hyde o sucede."],
  ["Jo Mullein","Lanterna Verde","15, 17","A revisão 17 substitui a lotação anterior. Jessica Cruz ocupa a vaga de 2024 até sua morte proposta em 2026. Jo recebe o anel e a vaga do setor 2814. Simon Baz continua em outro setor."],
  ["Victoria October","Candidata a Meia-Noite IV","15, 17","Pieter Cross encerra a carreira em 2020. A candidatura de 2024 aguarda decisão autoral. Não há titularidade confirmada após Pieter."],
- ["Capitão Átomo III","Identidade civil em aberto","12, 17","Estreia em 2015 e integra o Batalhão de Magog. Morre na explosão do Kansas, em 2022. Ryan Choi é Átomo III, de outra linhagem."],
+ ["Tim Zanetti","Breach → Capitão Átomo III","12, 17, Bíblia editorial","Estreia em 2015 e integra o Batalhão de Magog. Morre na explosão do Kansas, em 2022. Ryan Choi é Átomo III, de outra linhagem."],
  ["Jason Todd","Robin II","08, Bíblia editorial","Morte definitiva em 1989. O Capuz Vermelho da Corporação Batman é outro agente. David Zavimbe é candidato à identidade."],
  ["Tim Drake","Robin III → Asa Noturna II → Oráculo II","08, 10, 11","Assume Oráculo após a morte de Barbara em 2016. O avatar de Bruce é um sistema digital. Bruce morreu em 2013."],
  ["Authority","Estrutura governamental","14, 16, 17","A coalizão de 2004 foi temporária. Após Reino do Amanhã, Jackson King supervisiona a Authority. WildC.A.T.s e Stormwatch são subdivisões. Gen13 foi um experimento."],
