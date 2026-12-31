@@ -39,3 +39,15 @@ test("versões superadas e candidaturas",()=>{
  expect(profiles.find(r=>r[0]==="Damian Wayne")?.[2]).toBe("2007");
  expect(events.find(r=>r[1]==="Metal")?.[0]).toBe("2017");
 });
+import {people,uniforms,families} from "./people";
+test("fichas individuais, famílias e trajes",()=>{
+ console.log("Cobertura",people.length,families.length,uniforms.length);
+ const ids=people.map(r=>r[0]);
+ expect(new Set(ids).size).toBe(ids.length);
+ expect(ids).not.toContain("vaga");
+ expect(ids).toContain("Kara Kent");
+ expect(ids).toContain("Kara Zor-El");
+ for(const [name] of biographies)expect(ids).toContain(name);
+ for(const [name] of families)expect(ids).toContain(name);
+ for(const [name] of uniforms)expect(ids).toContain(name);
+});
