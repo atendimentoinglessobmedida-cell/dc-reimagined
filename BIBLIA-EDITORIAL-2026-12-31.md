@@ -43,3 +43,6 @@ Troia permanece Mulher-Maravilha; Diana retorna exclusivamente como Rainha das A
 
 ## Revisão posterior — Reino do Amanhã
 Troia e Deus Gavião morrem em Reino do Amanhã; Núbia sucede Troia. Deus Gavião estreia antes do evento. Kyle Rayner torna-se Lanterna Guardião. Magog lidera Batalhão da Justiça; explosão Capitão Átomo III integra catástrofe Kansas. Incorporar elenco de Reino do Amanhã adaptado à Terra única e pesquisar legados Project Superpowers. Após evento Renegados dissolvidos, membros redistribuídos entre Liga, Guardiões e Corporação Batman; Titãs voltam como subdivisão juvenil da Liga; governo cria WildC.A.T.s. Prevalece sobre revisões anteriores.
+
+## Expansão WildStorm e catálogo de personagens
+Authority é a principal força metahumana governamental americana após Reino do Amanhã; WildC.A.T.s e Stormwatch são subdivisões. Gen 13 é experimento governamental, não equipe permanente; sobreviventes absorvidos por outras organizações. Incorporar Red Racer, Flashlight, Optiman, Iron Knight, Accelerated Man, Captain Leatherwing histórico, Lady Quark, Lord Volt, elenco animado mencionado, internacionais, Era de Ouro, editoras incorporadas e WildStorm. Incorporar sagas adicionais sem multiverso, viagem temporal ou duplicidade de mantos. Datas e destinos específicos são propostas.
