@@ -20,3 +20,22 @@ test("sucessões após Reino do Amanhã",()=>{
  expect(teams.find(([name])=>name==="Liga da Justiça")?.[1]).toContain("Jo Mullein");
  expect(chapters[16][1]).toContain("Jo sucede");
 });
+
+import {snapshots,outcomes,rulings} from "./continuity";
+import {profiles} from "./atlas";
+test("formações, teto de titulares e sucessão no setor 2814",()=>{
+ for(const [,name,,members] of snapshots){
+  expect(new Set(members).size,name).toBe(members.length);
+  if(/^(Sociedade|Liga da Justiça)/.test(name)) expect(members.length,name).toBeLessThanOrEqual(12);
+ }
+ const rosters=snapshots.filter(([y,n])=>y>=2024&&n==="Liga da Justiça").map(s=>s[3]);
+ expect(rosters[0].filter(n=>!rosters[1].includes(n))).toEqual(["Jessica Cruz"]);
+ expect(rosters[1].filter(n=>!rosters[0].includes(n))).toEqual(["Jo Mullein"]);
+});
+test("versões superadas e candidaturas",()=>{
+ expect(outcomes.length).toBeGreaterThan(30);
+ expect(rulings.find(r=>r[0]==="Kara Zor-El")?.[3]).toContain("1925");
+ expect(profiles.find(r=>r[0]==="Victoria October")?.[1]).toMatch(/Candidata/);
+ expect(profiles.find(r=>r[0]==="Damian Wayne")?.[2]).toBe("2007");
+ expect(events.find(r=>r[1]==="Metal")?.[0]).toBe("2017");
+});
