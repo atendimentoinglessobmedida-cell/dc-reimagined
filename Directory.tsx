@@ -1,3 +1,4 @@
+import {RecordButton} from "./Wiki";
 import {selection,proposals2023} from "./selection";
 import {edition} from "./edicao";
 import Suit from "./Suit";
@@ -42,7 +43,8 @@ export default function Directory({open}:{open:(n:number)=>void}){
  <button key={id} onClick={()=>open(i)}>§ {i+1}</button>)}</div>}
  <div className="grid">{hits.slice(0,limit).map(({group,row:[name,...info]},i)=>
  <article key={i}><small>{group}</small><h3>{name}</h3>{name==="Tim Zanetti"&&["Uniformes","Personagens"].includes(group)&&<Suit/>}{info.map((s,j)=><p key={j}>{s}</p>)}
- {group==="Personagens"&&<References name={name}/>}
+ {["Personagens","Vilões","Genealogias"].includes(group)&&<RecordButton name={name} open={open}/>}
+ {group==="Personagens"&&name!=="Terra"&&<References name={name}/>}
  {group!=="Cronologia"&&<button onClick={()=>{choose("");search(name)}}>Buscar relações com {name}</button>}</article>)}</div>
  {hits.length>limit&&<button onClick={()=>show(limit+36)}>Mostrar mais registros</button>}
  </section>

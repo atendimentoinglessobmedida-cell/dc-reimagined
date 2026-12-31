@@ -85,3 +85,12 @@ test("sucessões biográficas sem sobreposição de anos completos",()=>{
   last.set(key,end??Infinity);
  }
 });
+import {villains,villainRows,byTitle} from "./villains";
+test("fichas de antagonistas e vínculos com acontecimentos",()=>{
+ expect(Object.keys(villains).sort()).toEqual(villainRows.map(r=>r[0]).sort());
+ for(const [name,bio] of Object.entries(villains)){
+  expect(bio.story.length,name).toBeGreaterThan(110);
+  for(const title of bio.appearances)expect(byTitle.has(title),name+" · "+title).toBe(true);
+ }
+ expect(villains.Terra.appearances).toEqual(["Contrato de Judas"]);
+});

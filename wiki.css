@@ -1,0 +1,13 @@
+.atlas dialog.dossier{box-sizing:border-box;position:fixed;inset:0;margin:auto;width:min(44rem,94vw);height:fit-content;max-height:88dvh;overflow:auto;overscroll-behavior:contain;background:#111f31;color:#efe8d8;border:1px solid #94774c;padding:0 clamp(16px,4vw,38px) 30px;border-radius:12px;text-align:left;overflow-wrap:anywhere}
+.atlas dialog.dossier::backdrop{background:rgb(3 10 19 / .82)}
+.atlas .dossier .controls{position:sticky;top:0;background:#111f31;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:12px 0;z-index:1}
+.atlas .dossier .controls button:last-child{margin-left:auto}
+.atlas .dossier h2{margin:.5em 0;color:#fff;font:700 clamp(26px,5vw,40px)/1.2 Georgia,serif;scroll-margin:95px}
+.atlas .dossier h3,.atlas .dossier small{color:#f1c882}
+.atlas .dossier p,.atlas .dossier li{color:#e1e9f0;font:17px/1.65 system-ui}
+.atlas .dossier ul{padding-left:1.3em}
+.atlas .dossier details{border-top:1px solid #485666}
+.atlas .relations{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0}
+.atlas .relations small{width:100%}
+.atlas .dossier button{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+body:has(.dossier[open]){overflow:hidden}

@@ -78,3 +78,22 @@ test("catálogos de adaptação e baixas sem confirmação",async({page})=>{
  await page.getByRole("searchbox").fill("Dick Grayson");
  await expect(page.locator(".directory article")).toContainText("sem morte confirmada");
 });
+test("antagonistas, vínculos e retorno por teclado",async({page})=>{
+ await page.setViewportSize({width:320,height:720});
+ await page.goto("http://127.0.0.1:4288/dc-reimagined/");
+ await page.getByRole("button",{name:"Vilões",exact:true}).click();
+ await page.getByRole("searchbox").fill("David Reid");
+ const trigger=page.getByRole("button",{name:"Abrir ficha de Magog"});
+ await trigger.click();
+ const modal=page.getByRole("dialog");
+ await modal.getByRole("button",{name:"Tim Zanetti"}).click();
+ await expect(modal.getByRole("heading",{name:"Tim Zanetti"})).toBeFocused();
+ expect(await modal.evaluate(el=>el.scrollWidth<=el.clientWidth)).toBe(true);
+ await modal.getByText("Voltar a Magog").click();
+ await page.keyboard.press("Escape");
+ await expect(trigger).toBeFocused();
+ await trigger.click();
+ await modal.getByText("2022 · Kansas").click();
+ await modal.getByRole("button",{name:/Ler O preço/}).click();
+ await expect(page.locator(".paper")).toBeFocused();
+});
