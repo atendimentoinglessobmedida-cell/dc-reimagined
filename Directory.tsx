@@ -1,7 +1,11 @@
 import {useState} from "react";
 import {profiles,biographies,teams,legacies,careerDetails,catalog,historical,chapters,events} from "./atlas";
 
+import {rulings,snapshots,outcomes} from "./continuity";
 const groups:Record<string,string[][]>={
+ "Continuidade":rulings.map(([name,role,source,text])=>[name,role,text,"Fontes · "+source]),
+ "Formações históricas":snapshots.map(([year,name,source,names])=>[name,String(year),names.join(" · "),"Documento "+source]),
+ "Destinos":outcomes,
  Personagens:profiles.map(([name,role,year,text])=>[name,role,year,text]),
  "Biografias propostas":biographies.map(([name,role,b,s,e,d,text])=>[name,role,
    "Nascimento "+b+" · Estreia "+s+(e?" · Fim de atuação "+e:"")+(d?" · Morte "+d:""),text]),
