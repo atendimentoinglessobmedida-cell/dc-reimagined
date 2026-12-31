@@ -1,3 +1,4 @@
+import {selection,proposals2023} from "./selection";
 import {edition} from "./edicao";
 import Suit from "./Suit";
 import {people,families,uniforms,normalize,related} from "./people";
@@ -10,6 +11,8 @@ const groups:Record<string,string[][]>={
  "Formações históricas":snapshots.map(([year,name,source,names])=>[name,String(year),names.join(" · "),"Documento "+source]),
  "Equipes e missões":archives.map(([year,title,text,members])=>[title,String(year),text,members]),
  "Destinos":outcomes,
+ "Propostas de adaptação":selection,
+ "Batalha de 2023":proposals2023.map(name=>[name,"Baixa proposta no documento 12. Destino em revisão, sem morte confirmada nesta lista."]),
  Personagens:people,
  "Biografias propostas":biographies.map(([name,role,b,s,e,d,text])=>[name,role,
    "Nascimento "+b+" · Estreia "+s+(e?" · Fim de atuação "+e:"")+(d?" · Morte "+d:""),text]),

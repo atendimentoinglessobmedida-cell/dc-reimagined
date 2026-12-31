@@ -41,7 +41,7 @@ test("versões superadas e candidaturas",()=>{
 });
 import {people,uniforms,families} from "./people";
 test("fichas individuais, famílias e trajes",()=>{
- console.log("Cobertura",people.length,families.length,uniforms.length);
+ expect(people.length).toBeGreaterThanOrEqual(510);
  const ids=people.map(r=>r[0]);
  expect(new Set(ids).size).toBe(ids.length);
  expect(ids).not.toContain("vaga");
@@ -67,4 +67,21 @@ test("cobertura integral dos documentos, eventos e sagas",()=>{
  const missing=arcs.filter(a=>!events.some(e=>e[0]===a.year&&e[1]===a.title));
  expect(missing).toEqual([]);
  expect(edition.flat().join(" ")).not.toMatch(/Jason retorna|Caçador de Marte|Doutor Meia-Noite|Doutor Destino/);
+});
+
+import {selection,proposals2023} from "./selection";
+test("catálogo dos documentos 12 e 14",()=>{
+ expect(selection.length).toBeGreaterThanOrEqual(164);
+ expect(selection.every(row=>row.every(x=>x.trim().length>0))).toBe(true);
+ expect(selection.filter(r=>r[1]==="Reino do Amanhã")).toHaveLength(24);
+ for(const n of ["Buddha","Harlequin","Sunburst japonês","Sunburst (WildStorm)","Kid Terror","Minute-Man","Galatea","Frostbite","Son of Vulcan"])expect(selection.map(r=>r[0])).toContain(n);
+ expect(proposals2023).not.toContain("Apollo");
+});
+test("sucessões biográficas sem sobreposição de anos completos",()=>{
+ const last=new Map<string,number>();
+ for(const [,role,,start,end] of biographies){
+  const key=role.replace(/ [IVX]+$/,"");
+  expect(start,role).toBeGreaterThanOrEqual(last.get(key)??0);
+  last.set(key,end??Infinity);
+ }
 });
