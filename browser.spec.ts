@@ -2,7 +2,7 @@ import { chromium, test, expect } from "@playwright/test";
 for (const width of [390, 1440])
   test("acesso e manifesto " + width, async () => {
     const ctx = await chromium.launchPersistentContext("", {
-      executablePath: "/usr/bin/chromium",
+      executablePath: process.env.CHROMIUM_PATH,
       args: ["--no-sandbox"],
     });
     const page = await ctx.newPage();
@@ -25,6 +25,6 @@ for (const width of [390, 1440])
     expect(
       (await c.send("Page.getInstallabilityErrors")).installabilityErrors,
     ).toEqual([]);
-    await page.screenshot({ path: "/tmp/login" + width + ".png" });
+    await page.screenshot({ path: "test-results/login" + width + ".png" });
     await ctx.close();
   });

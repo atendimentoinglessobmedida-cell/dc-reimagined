@@ -1,1 +1,1 @@
-{"name":"DC Reimagined","short_name":"DC Arquivo","start_url":"/","display":"standalone","background_color":"#081421","theme_color":"#081421","icons":[{"src":"/192.png","sizes":"192x192","type":"image/png"},{"src":"/512.png","sizes":"512x512","type":"image/png"}]}
+{"name":"DC Reimagined","short_name":"DC Arquivo","start_url":"./","display":"standalone","background_color":"#081421","theme_color":"#081421","icons":[{"src":"./192.png","sizes":"192x192","type":"image/png"},{"src":"./512.png","sizes":"512x512","type":"image/png"}]}
