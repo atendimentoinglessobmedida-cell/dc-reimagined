@@ -46,3 +46,6 @@ Troia e Deus Gavião morrem em Reino do Amanhã; Núbia sucede Troia. Deus Gavi�
 
 ## Expansão WildStorm e catálogo de personagens
 Authority é a principal força metahumana governamental americana após Reino do Amanhã; WildC.A.T.s e Stormwatch são subdivisões. Gen 13 é experimento governamental, não equipe permanente; sobreviventes absorvidos por outras organizações. Incorporar Red Racer, Flashlight, Optiman, Iron Knight, Accelerated Man, Captain Leatherwing histórico, Lady Quark, Lord Volt, elenco animado mencionado, internacionais, Era de Ouro, editoras incorporadas e WildStorm. Incorporar sagas adicionais sem multiverso, viagem temporal ou duplicidade de mantos. Datas e destinos específicos são propostas.
+
+## Nomenclatura
+O manto de Kent Nelson e seus sucessores é Fate, sem Doctor ou Doutor. Meia-Noite também não usa Doutor.
