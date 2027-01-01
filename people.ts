@@ -2,11 +2,13 @@ import {selection} from "./selection";
 import {profiles,teams,catalog,biographies,legacies,events,careerDetails,historical} from "./atlas";
 import {snapshots,rulings,outcomes,archives} from "./continuity";
 export const families=[
+ ["Talia","Ra’s al Ghul","Pai e filha · Documento 13"],
+ ["Kara Zor-El","Clark Kent","Primos · Livro, seção 04"],
  ["Damian Wayne","Bruce Wayne e Talia","Filiação · Documento 08"],
  ["Bruce Wayne Jr.","Bruce Wayne e Selina","Filiação · Documento 08"],
  ["Mar’i Grayson","Dick Grayson e Estelar","Nightstar · Documento 09"],
- ["Olivia Queen","Oliver Queen e Dinah Lance II","Filiação proposta · Canário III"],
- ["Christopher Kent","Família Kent","Acolhimento na infância · Documento 09"],
+ ["Olivia Queen","Oliver Queen e Dinah Lance","Filiação proposta · Canário III"],
+ ["Christopher Kent","Clark Kent e Lois Lane","Acolhimento na infância · Documento 09"],
  ["Jonathan Kent","Conner Kent","Paternidade proposta · Documento 09"],
  ["Helena Wayne","Bruce Wayne Jr.","Filiação proposta · Documento 12"],
  ["Dinah Lance","Dinah Drake","Mãe e filha · Documento 05"],
@@ -19,7 +21,7 @@ export const families=[
  ["Lian Harper","Roy Harper","Pai e filha · Documento 09"],
  ["Zachary Zatara","Zatanna","Sobrinho · Documento 09"],
  ["Whiz","Mary Bromfield e Freddy Freeman","Filho · Estreia em 2026. Nome civil e nascimento em aberto."],
- ["Max Faraday","Jenny Faraday","Irmãos · Código da Criação"]
+ ["Max Faraday","Jenny Faraday","Irmãos · Documento 16"]
 ];
 const names:Record<string,string>={
  "Rising Sun":"Sol Nascente","August General in Iron":"General de Ferro","Thunderlord":"Senhor do Trovão","Owlwoman":"Mulher-Coruja","Little Mermaid":"Pequena Sereia","Doll Man":"Darrell Dane","Human Bomb":"Roy Lincoln","Human Bomb II":"Andy Franklin","Lady Fantasma II":"Dee Tyler","Starman IV":"Jack Knight","Nightshade":"Sombra da Noite","Breach":"Tim Zanetti","Rex Stewart":"Warhawk","Static":"Super Choque","Americommando":"Tex Thomson","Firebrand":"Rod Reilly","Ray I":"Langford Terrill",
@@ -51,7 +53,7 @@ for(const [name,role,birth,start,end,death,text] of biographies)add(name,role,
 for(const [name,role,source,text] of rulings)if(name!=="Authority"&&name!=="Starman")add(name,role,text,"Fontes · "+source);
 for(const [name,parents,kind] of families){
  add(name,parents+" · "+kind);
- for(const parent of parents.split(" e "))if(parent!=="Família Kent")add(parent,"Vínculo com "+name+" · "+kind);
+ for(const parent of parents.split(" e "))add(parent,"Vínculo com "+name+" · "+kind);
 }
 for(const [name,year,cause] of outcomes)add(name,"Destino proposto · "+year+" · "+cause);
 for(const [year,team,,members] of snapshots)for(const m of members)add(m.split(" (")[0],team+" · "+year);

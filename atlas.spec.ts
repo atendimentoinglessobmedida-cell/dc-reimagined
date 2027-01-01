@@ -97,3 +97,17 @@ test("antagonistas, vínculos e retorno por teclado",async({page})=>{
  await modal.getByRole("button",{name:/Ler O preço/}).click();
  await expect(page.locator(".paper")).toBeFocused();
 });
+test("famílias, parentesco em dois sentidos e propostas",async({page})=>{
+ await page.goto("http://127.0.0.1:4288/dc-reimagined/");
+ await page.getByRole("button",{name:"Famílias",exact:true}).click();
+ await page.getByRole("searchbox").fill("Damian");
+ await page.getByRole("button",{name:"Abrir ficha de Damian Wayne"}).click();
+ const d=page.getByRole("dialog");
+ await d.getByRole("button",{name:"Talia",exact:true}).first().click();
+ await d.getByRole("button",{name:"Ra’s al Ghul",exact:true}).first().click();
+ await expect(d.getByRole("heading",{name:"Ra’s al Ghul",exact:true})).toBeVisible();
+ await page.keyboard.press("Escape");
+ await page.getByRole("searchbox").fill("");
+ await page.getByRole("button",{name:"Somente filiações propostas"}).click();
+ await expect(page.locator(".kin")).toHaveCount(3);
+});
