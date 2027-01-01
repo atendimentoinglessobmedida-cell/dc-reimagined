@@ -20,7 +20,6 @@ O [panorama publicado pela DC](https://www.dc.com/blog/2022/11/30/wild-storm-a-c
 
 ## Decisões reservadas ao autor
 
-- Victoria October é candidata a Meia-Noite IV. O último titular documentado é Pieter Cross.
 - O documento 12 propõe baixas na batalha de 2023, incluindo Dick, Luthor, Cyborg e Aço. Apollo tem confirmação posterior no documento 16. As propostas restantes ficam pesquisáveis separadamente.
 - A identidade civil de Whiz e seu nascimento permanecem em aberto. O parentesco com Mary e Freddy e a estreia em 2026 estão registrados.
 - As datas de guerra e os elencos sem documentação anual não permitem afirmar presença contínua. A mera inclusão em uma missão não transfere a titularidade de uma equipe.

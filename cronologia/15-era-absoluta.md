@@ -9,7 +9,6 @@
 - Jo Mullein — Lanterna Verde (2026): Outro setor; fenômeno energético inspirado em Absolute.
 - M'gann — Lady Marte (2014): Telepatia e percepção emocional; J’onn permanece morto.
 - Carrie Kelley — Robin VI (2025): Parceira de Damian e integrante dos Titãs.
-- Victoria October — Meia-Noite IV (2024): Candidata proposta, não titular confirmada.
 - Thom Kallor — Starman VI (2024): Sucessor contemporâneo, sem viagem temporal.
 
 1955 — Starman — Mikaal Tomas — Assume após aposentadoria de Ted; encerra titularidade em 1970.
@@ -22,4 +21,4 @@
 
 2026 — Era Absoluta — Após Absolute Power, Damian, Christopher, Núbia, Bart e Lady Marte enfrentam perda de recursos e desconfiança. Jo Mullein atua em outro setor. Sem outra Terra.
 
-Starman: Ted 1939–1954; Mikaal 1955–1970; David 1971–1982; Jack 1982–2006; Will 2007–2023; Thom 2024; Farris futuro. Gavyn identidade cósmica distinta. Meia-Noite sem Doutor. Victoria candidata. Carrie Robin VI. Lanternas por setor. Fonte conceitual: https://www.dcuniverseinfinite.com/collections/cc-dc-absoluteuniverse
+Starman: Ted 1939–1954; Mikaal 1955–1970; David 1971–1982; Jack 1982–2006; Will 2007–2023; Thom 2024; Farris futuro. Gavyn identidade cósmica distinta. Meia-Noite sem Doutor. Carrie Robin VI. Lanternas por setor. Fonte conceitual: https://www.dcuniverseinfinite.com/collections/cc-dc-absoluteuniverse

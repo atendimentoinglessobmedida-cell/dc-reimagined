@@ -10,7 +10,7 @@ Rascunho editorial, datas ficcionais propostas, não aprovadas. Idades aproximad
 |1917|EUA entram na guerra; Revolução Russa; arquivos secretos|Jay Garrick, Wesley Dodds|
 |1918|Armistício; Hipólita afasta-se da atuação regular|Alan Scott|
 |1919|Versalhes; arquivos governamentais|Kent Nelson|
-|1920|Liga das Nações; Richard Occult investiga fenômenos|Charles McNider|
+|1920|Liga das Nações; Richard Occult investiga fenômenos|Charles M. McNider|
 |1921|Redes ocultistas|Carter Hall|
 |1922|Tutancâmon; referências a Nabu|Shiera Sanders|
 |1923|Instabilidade alemã; círculos de pesquisa|Dinah Drake|

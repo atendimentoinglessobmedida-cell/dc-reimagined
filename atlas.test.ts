@@ -35,7 +35,7 @@ test("formações, teto de titulares e sucessão no setor 2814",()=>{
 test("versões superadas e candidaturas",()=>{
  expect(outcomes.length).toBeGreaterThan(30);
  expect(rulings.find(r=>r[0]==="Kara Zor-El")?.[3]).toContain("1925");
- expect(profiles.find(r=>r[0]==="Victoria October")?.[1]).toMatch(/Candidata/);
+ expect(legacies.find(r=>r[0]==="Meia-Noite")?.[1]).toBe("Charles M. McNider → Beth Chapel → Pieter Anton Cross");
  expect(profiles.find(r=>r[0]==="Damian Wayne")?.[2]).toBe("2007");
  expect(events.find(r=>r[1]==="Metal")?.[0]).toBe("2017");
 });
@@ -104,7 +104,7 @@ test("todos os vínculos têm família e fichas nas duas pontas",()=>{
 import {histories,proposedNames} from "./histories";
 test("histórias com registros individuais, eventos e referências válidos",()=>{
  const names=new Set(people.map(r=>r[0]));
- expect(Object.keys(histories).length).toBe(60);
+ expect(Object.keys(histories).length).toBeGreaterThanOrEqual(63);
  expect(proposedNames.size).toBe(30);
  const missing=new Set<string>();
  for(const [name,bio] of Object.entries({...histories,...villains})){
@@ -113,4 +113,12 @@ test("histórias com registros individuais, eventos e referências válidos",()=
   for(const title of bio.appearances)expect(byTitle.has(title),name+" · "+title).toBe(true);
  }
  expect([...missing]).toEqual([]);
+});
+test("três titulares de Meia-Noite, separados de Midnight",()=>{
+ const names=["Charles M. McNider","Beth Chapel","Pieter Anton Cross"];
+ expect(legacies.find(r=>r[0]==="Meia-Noite")?.[1].split(" → ")).toEqual(names);
+ expect(people.filter(r=>r.includes("Legado · Meia-Noite")).map(r=>r[0]).sort()).toEqual([...names].sort());
+ expect(chapters.flat().join(" ")).not.toMatch(/Meia-Noite IV|Victoria candidata|Doutora? Meia-Noite/);
+ expect(events.find(r=>r[1]==="Invasão")?.[2]).toContain("Beth Chapel");
+ expect(events.find(r=>r[1]==="Perdas")?.[2]).toContain("Pieter Anton Cross");
 });
