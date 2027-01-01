@@ -152,3 +152,14 @@ test("perfis de WildStorm e passagem do século",async({page})=>{
  await modal.getByRole("button",{name:"Jenny Quantum",exact:true}).click();
  await expect(modal).toContainText("2000");
 });
+test("sinopses identificadas e isoladas da cronologia",async({page})=>{
+ await page.goto("http://127.0.0.1:4288/dc-reimagined/");
+ await page.getByRole("button",{name:"Histórias individuais"}).click();
+ await page.getByRole("button",{name:"Sinopses",exact:true}).click();
+ await page.getByRole("button",{name:"Mostrar mais histórias"}).click();
+ await page.getByRole("searchbox").fill("Yara Flor");
+ await page.getByRole("button",{name:"Abrir ficha de Yara Flor"}).click();
+ const d=page.getByRole("dialog");
+ await expect(d).toContainText("Fora da cronologia aprovada");
+ await expect(d.getByText("Acontecimentos e consequências")).toHaveCount(0);
+});

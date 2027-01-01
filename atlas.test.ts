@@ -144,3 +144,17 @@ test("passagem de ontem para os Titãs e revisão dos destinos",()=>{
  expect(histories["Natasha Irons"].story).toContain("depende");
  expect(people.find(r=>r[0]==="Constance")).toContain("Raposa Escarlate II");
 });
+import {sketches} from "./sketches";
+test("cobertura individual e isolamento das propostas",()=>{
+ const names=people.map(([name])=>name);
+ expect(names.filter(name=>!histories[name]&&!villains[name])).toEqual([]);
+ expect(Object.keys(histories).filter(name=>villains[name])).toEqual([]);
+ expect(Object.keys(sketches)).toHaveLength(115);
+ const timeline=events.flat().join(" ");
+ for(const [name,s] of Object.entries(sketches)){
+  expect(s.appearances,name).toHaveLength(0);
+  expect(timeline).not.toContain(s.story);
+  expect(s.theme).toContain("proposta");
+ }
+ console.log("Pessoas",names.length,"Histórias",Object.keys(histories).length,"Sinopses",Object.keys(sketches).length);
+});

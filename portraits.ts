@@ -300,3 +300,71 @@ chapter("A guerra de duas gerações","Stormwatch|Change or Die|Authority",{
  "Battalion":"Battalion integrou a primeira força orbital sob Bendix em 1986. O codinome individual permanece separado do nome coletivo Batalhão da Justiça, comandado por Magog em 2021.",
  "Fuji":"A formação inaugural de Stormwatch em 1986 incluiu Fuji e Winter. Após o encerramento das embaixadas em 2019, Fuji passou à estrutura de cooperação internacional dos Guardiões."
 });
+chapter("Da guerra à reconstrução","Expansão da Era de Ouro|Projeto M|Fim da guerra",{
+ "Black X":"A revisão de 1940 o inclui entre os novos agentes. Dois anos depois, integrou a Força-Tarefa X sob Rick Flag Sr. A missão antecedeu em duas décadas o Esquadrão permanente.",
+ "Spider Widow":"A vigilante aparece entre as estreias de 1940 com Black X e Tarântula. Sua inclusão na expansão da Era de Ouro preserva uma identidade separada do Spider dos Sete Soldados.",
+ "Red Torpedo":"O documento 04 propõe nascimento em 1903 e estreia em 1940. Red Torpedo ingressou nos Combatentes em 1941 e morreu em 1944, antes do fim da guerra.",
+ "Neon":"Nascido em 1910 na cronologia proposta, estreou em 1940 e entrou nos Combatentes no ano seguinte. O fim da carreira em 1953 antecede em vinte e um anos a morte registrada em 1974.",
+ "Captain Triumph":"A cronologia proposta situa o nascimento em 1918, a estreia e o ingresso nos Combatentes em 1943. Continuou em atividade até 1955 e morreu em 1981.",
+ "Invisible Hood":"O documento 04 propõe que tenha nascido em 1909. Estreou em 1939 e ingressou nos Combatentes em 1941. Morreu no ano seguinte.",
+ "Quicksilver":"A revisão da guerra situa a estreia de Quicksilver em 1939, na mesma leva de TNT e Red Bee. A inclusão posterior no catálogo preserva a participação individual durante o primeiro ciclo de heróis.",
+ "Johnny Thunder":"A proposta do documento 04 situa o nascimento em 1918 e a estreia em 1940. A entrada nos Combatentes veio no pós-guerra, em 1946. Deixou o campo em 1954 e morreu em 1987.",
+ "Miss America":"A revisão 04 registra o ingresso nos Combatentes em 1941. Em 1956, continuava na equipe enquanto a Sociedade permanecia suspensa. A carreira terminou em 1960 e a proposta de morte aponta para 1992.",
+ "Captain Comet I":"A carreira proposta se estende de 1951 a 1975. Após a aposentadoria, o primeiro Capitão Cometa colaborou na emergência de 1985. A consolidação de destinos propõe a morte em 2005."
+});
+chapter("Pioneiros independentes","Expansão|Primeira geração|Pós-guerra",{
+ "Black Terror":"A cronologia de 1938 situa Black Terror na geração de Jay Garrick e Wesley Dodds. O documento 12 propõe uma sucessão em 1962 e outra em 1995. Os dois anos continuam em avaliação.",
+ "Fighting Yank":"Sua atividade aparece na primeira geração de 1938 e ganha espaço em 1942 com Flame. A proposta de um descendente para 1972 depende de estabelecer o encerramento da carreira anterior.",
+ "Green Lama":"O nome aparece entre os vigilantes de 1936, ano do retorno de Hipólita. A passagem para um discípulo tibetano em 1975 foi sugerida no documento 12, sem confirmação da troca.",
+ "Mr Scarlet":"O documento 03 registra a estreia de Brian Butler como Senhor Escarlate em 1947. Trabalhou com Pinky como aprendiz. Um segundo titular aparece entre os projetos de adaptação posteriores.",
+ "Pinky":"O ingresso de Pinky na atividade heroica está ligado à estreia de Brian Butler em 1947. O registro descreve aprendizado ao lado de Mr Scarlet, sem atribuir a Pinky uma sucessão automática."
+});
+chapter("Expansão internacional · Millennium","Millennium|Invasão|Guardiões em crise",{
+ "Gloss":"Na crise de 1987, o nome de Gloss apareceu ao lado de Jet e Extraño entre os candidatos aos Guardiões. A revisão 17 registra a candidatura durante a investigação das infiltrações.",
+ "Extraño":"O nome de Extraño aparece no catálogo internacional e na seleção de 1987. A candidatura à equipe da ONU veio durante a crise dos Caçadores Cósmicos, quando Hal e John investigavam as infiltrações.",
+ "Jet":"A seleção de 1987 situou Jet entre as possibilidades de expansão dos Guardiões. A revisão posterior conservou o registro de candidatura sem definir o ano de ingresso.",
+ "Seraph":"Serafim aparece nas relações internacionais dos Guardiões durante a década de 1980. Depois da morte de Estrela Vermelha, o documento 10 situa a aposentadoria de Serafim na crise de 2018.",
+ "Tuatara":"A primeira parte da carreira de Tuatara está vinculada aos Guardiões Globais. A revisão da Invasão no documento 08 registra sua morte em 1988. A inclusão no catálogo internacional conserva a memória desse período."
+});
+chapter("Guardiões Globais · A transição de 2019","Guardiões em crise|Dissolução|A nova Liga",{
+ "Aztek":"A primeira atuação de Aztek no México foi situada em 1997. Depois do encerramento das embaixadas, passou à estrutura da ONU. A relação dos Guardiões ainda o inclui após Reino do Amanhã.",
+ "Mulher-Coruja":"O catálogo internacional usa também o nome Owlwoman. A Mulher-Coruja permaneceu nos Guardiões durante a chegada dos integrantes das antigas embaixadas em 2019.",
+ "Pequena Sereia":"Little Mermaid aparece como Pequena Sereia nas listas da ONU. Em 2019, manteve o vínculo com os Guardiões, que receberam parte dos integrantes da Liga.",
+ "Fahrenheit":"A formação de 2019 manteve Fahrenheit nos Guardiões Globais. O documento 12 inclui seu nome entre as possíveis baixas de 2023. O desfecho permanece em discussão.",
+ "Cascade":"Na transição determinada pela dissolução de 2019, Cascade já estava entre os integrantes dos Guardiões. Permaneceu na relação internacional depois da chegada dos novos agentes.",
+ "Sandstorm":"O documento 11 registra Sandstorm no núcleo que continuou respondendo à ONU em 2019. O nome volta a aparecer na composição de referência dos Guardiões Globais.",
+ "Demônio da Tasmânia":"Os registros da Invasão de 1988 já o situam entre os Guardiões. Em 2019, seu nome volta à composição internacional. As duas datas documentam momentos distintos da carreira.",
+ "Doutor":"Os Guardiões mantiveram o agente chamado Doutor na reorganização de 2019. O nome identifica um integrante da estrutura internacional, separado dos legados de Fate e Meia-Noite.",
+ "Dragão Celestial":"O quadro dos Guardiões de 2019 inclui Dragão Celestial entre os integrantes que permaneceram após a dissolução da Liga. A relação posterior o conserva na estrutura da ONU.",
+ "Relâmpago":"Jennifer Pierce aparece em 2012 como Lightning, na geração de Nightstar. A trajetória como Relâmpago passa pela equipe brasileira de 2017 e pela formação de referência dos Guardiões.",
+ "Amazing-Man III":"O terceiro mandato de Amazing-Man pertence a uma geração posterior à perda do segundo na Crise Cósmica. O atlas situa o terceiro titular nos Guardiões Globais.",
+ "Courtney Whitmore":"Courtney atua como Stargirl, uma identidade ligada ao legado de Star-Spangled Kid. O registro da década de 2000 a situa na Justiça Jovem. Em 2019, participou dos Titãs temporários. A formação de referência a inclui nos Guardiões.",
+ "Optiman":"A revisão internacional de 1968 abre espaço para a introdução gradual de Optiman. A história de 2018 o situa na mesma Terra dos demais heróis. Seu nome está na formação internacional dos Guardiões.",
+ "Flashlight":"A adaptação internacional distingue Flashlight dos titulares terrestres do setor 2814. Aparece na geração discutida em 2018 e na lista posterior dos Guardiões Globais."
+});
+chapter("Stormwatch · Duas formações","Stormwatch|Final Orbit|Authority",{
+ "Hellstrike":"Sob Bendix, Hellstrike participou da formação orbital de 1986. O nome reaparece em 2025 entre os integrantes de Stormwatch sob a nova direção governamental.",
+ "Diva":"Diva integrou a primeira força orbital da ONU. Depois da suspensão institucional de 2008, o próximo quadro consolidado com seu nome é o da divisão reorganizada em 2025.",
+ "Stratos":"A estreia institucional de Stormwatch em 1986 reuniu Stratos e Cannon. Em 2025, os dois constam novamente na mesma divisão. Os registros não presumem continuidade de serviço durante a suspensão.",
+ "Cannon":"Cannon serviu na equipe orbital de Bendix em 1986. Em 2025, Stormwatch tem outro comando. A composição sob a Authority conserva seu nome ao lado dos veteranos Diva e Hellstrike."
+});
+chapter("Wetworks · A operação de 1987","Wetworks",{
+ "Grail":"Em 1987, Grail atuou sob Jackson Dane no combate às facções vampíricas. A participação documentada é posterior à experiência de Dane no Team 7.",
+ "Mother One":"O documento 16 registra Mother One entre os seis agentes reunidos por Dane para enfrentar facções vampíricas. A operação de 1987 estabelece sua ligação com Wetworks.",
+ "Pilgrim":"A ficha de Pilgrim começa na ofensiva de 1987, quando Dane conduziu Wetworks contra grupos vampíricos. Grail e Mother One aparecem na mesma formação.",
+ "Jester":"O registro de Wetworks situa Jester na missão de 1987. A identificação fica separada da de Charles Lambert, o Jester belga aposentado ao fim da Segunda Guerra.",
+ "Dozer":"A primeira formação documentada de Dozer é Wetworks. Em 1987, participou com Pilgrim e Crossbones do grupo que acompanhou Jackson Dane na campanha contra as facções vampíricas.",
+ "Crossbones":"O nome de Crossbones completa a formação de Wetworks sob Dane em 1987. O arquivo de WildStorm documenta a campanha contra as facções vampíricas e deixa em aberto a saída individual."
+});
+chapter("DV8 · O programa de Ivana Baiul","Gen13 e DV8",{
+ "Threshold":"O levantamento de 2002 coloca Threshold entre os jovens sob controle de Ivana Baiul. Sua trajetória pertence ao grupo DV8 no momento em que Lynch ajudava os sobreviventes de Gen13 a escapar.",
+ "Bliss":"Bliss consta na lista de experimentos de Ivana Baiul em 2002. A permanência em DV8 a distingue dos jovens encaminhados à formação juvenil depois da denúncia de Lynch.",
+ "Copycat":"A primeira identificação de Copycat no documento 16 ocorre no grupo DV8, em 2002. Os registros da fuga do outro grupo não incluem seu nome entre os cinco sobreviventes transferidos.",
+ "Sublime":"Em 2002, Sublime aparece no levantamento de DV8 sob direção de Ivana Baiul. O documento preserva a origem experimental da personagem sem determinar seu destino posterior.",
+ "Powerhaus":"O registro de Powerhaus faz parte do programa DV8, contemporâneo da denúncia de Lynch em 2002. O arquivo mantém o vínculo com Ivana Baiul e não estabelece uma transferência para a Justiça Jovem.",
+ "Evo":"O documento 16 situa Evo entre os sete participantes conhecidos de DV8. A crise de 2002 separou a trajetória desse grupo da dos cinco jovens auxiliados por Lynch.",
+ "Frostbite":"Frostbite integra a relação de DV8 em 2002. O controle de Ivana Baiul é o último vínculo registrado nessa etapa. A formação permanece classificada como programa experimental."
+});
+chapter("Os resgates de 2021","Dissolução|Magog",{
+ "Super Choque":"Em 2019, Super Choque integrou os Titãs que voltaram a atuar de modo independente. Em 2021, trabalhou nos resgates ao lado de Nightstar, Gear e Micron, enquanto Magog assumia o Batalhão."
+});
