@@ -111,3 +111,24 @@ test("famílias, parentesco em dois sentidos e propostas",async({page})=>{
  await page.getByRole("button",{name:"Somente filiações propostas"}).click();
  await expect(page.locator(".kin")).toHaveCount(3);
 });
+test("histórias individuais, propostas e acesso offline ao livro",async({page,context})=>{
+ await page.goto("http://127.0.0.1:4288/dc-reimagined/");
+ await page.evaluate(async()=>{await navigator.serviceWorker.ready});
+ await context.setOffline(true);
+ await page.reload();
+ await page.getByRole("button",{name:"Histórias individuais"}).click();
+ await page.getByRole("button",{name:"Propostas",exact:true}).click();
+ await expect(page.getByRole("status")).toHaveText("30 de 60 histórias");
+ await page.getByRole("searchbox").fill("Richard Grey");
+ await page.getByRole("button",{name:/Abrir ficha de Richard Grey/}).click();
+ const modal=page.getByRole("dialog");
+ await modal.getByRole("button",{name:"Ryan Kendall"}).click();
+ await expect(modal.getByText("Condor Negro II · Biografia proposta")).toBeVisible();
+ await page.keyboard.press("Escape");
+ await page.getByRole("button",{name:"Trajetórias"}).click();
+ await page.getByRole("searchbox").fill("Breach");
+ await page.getByRole("button",{name:"Abrir ficha de Tim Zanetti"}).click();
+ await modal.getByText("2022 · Kansas").click();
+ await modal.getByRole("button",{name:/Ler O preço/}).click();
+ await expect(page.locator(".bookkicker")).toContainText("10/19");
+});
