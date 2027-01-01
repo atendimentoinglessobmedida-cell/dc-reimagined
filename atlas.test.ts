@@ -137,3 +137,10 @@ test("eventos de WildStorm e Gotham não reabrem destinos",()=>{
  expect(histories["Capuz Vermelho"].story).toContain("Jason Todd morreu em 1989");
  expect(histories["Cassandra Cain"].story).toContain("Órfã");
 });
+test("passagem de ontem para os Titãs e revisão dos destinos",()=>{
+ expect(histories.Warhawk.story).toContain("Rex Stewart");
+ expect(histories["Sargento Aço"].story).toContain("1985");
+ expect(histories.Vixen.story).toContain("2024");
+ expect(histories["Natasha Irons"].story).toContain("depende");
+ expect(people.find(r=>r[0]==="Constance")).toContain("Raposa Escarlate II");
+});

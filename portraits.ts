@@ -141,3 +141,162 @@ chapter("Planetary · A investigação dos Four","Planetary|Divine Right",{
  "Max Faraday":"Em 2006, Max e a irmã Jenny descobriram o código da Criação. A história de Divine Right preserva a sequência dos acontecimentos anteriores à descoberta.",
  "Jenny Faraday":"Jenny participou da descoberta do código da Criação ao lado do irmão Max em 2006. A ligação familiar distingue Jenny Faraday de Jenny Sparks e Jenny Quantum, associadas à passagem do século."
 });
+chapter("Resgate e inteligência · 1940","Sete Soldados|All-Star Squadron",{
+ "Wing":"A colaboração com os primeiros vigilantes antecedeu a operação dos Sete Soldados. Wing regressou da missão de 1940. Quatro anos depois, voltou ao campo sob o comando de Hipólita e morreu protegendo civis.",
+ "Spider":"O vigilante britânico aparece com Clock entre os primeiros agentes europeus. Em 1940, ambos participaram da missão de Lee Travis. Em 1942, Spider voltou ao campo na Força-Tarefa X de Rick Flag.",
+ "Clock":"A cronologia ampliada situa sua atividade inicial na Irlanda em 1930. Participou da missão dos Sete Soldados e se aposentou quando ela terminou. O documento 18 propõe 1970 como ano de sua morte.",
+ "Face":"A revisão ampliada registra sua estreia em 1931. Face participou do resgate de 1940 com os Sete Soldados. Sobreviveu à operação, mas a revisão de guerra registra sua morte no ano seguinte.",
+ "Miss Fury":"A vigilante britânica integrou o grupo de inteligência de Lee Travis e a operação de proteção civil de Hipólita. A revisão do documento 02 situa sua aposentadoria depois do trabalho com a rede internacional."
+});
+chapter("Combatentes · As primeiras vagas","Combatentes da Liberdade|Fim da guerra|Aliança da Justiça",{
+ "Tio Sam":"Em 1941, representava os Combatentes enquanto o Sargento Aço dirigia as operações. Permaneceu na formação reduzida de 1945 e na lista de 1956, durante a suspensão da Sociedade.",
+ "Tex Thomson":"Tex passou de Senhor América a Americommando. Sob o segundo nome, entrou nos Combatentes em 1941. Participou da missão All-Star Squadron e morreu em operação em 1945, antes do fim da guerra.",
+ "Spy Smasher":"Integrou a primeira formação dos Combatentes. Em 1944, ficou sob as ordens de Hipólita na missão All-Star Squadron. A relação final de combatentes no encerramento da guerra já não incluía seu nome.",
+ "Bulletman":"Em 1941, entrou nos Combatentes com Bulletgirl. Ambos permaneceram no quadro depois da vitória aliada. Em 1948, um acidente durante um resgate encerrou a vida de Bulletman.",
+ "Bulletgirl":"Sobreviveu à guerra e atravessou a transição dos Combatentes para o trabalho de paz. Em 1948, depois da morte de Bulletman em um resgate, encerrou a carreira.",
+ "Guardião":"Em 1941, integrou a equipe de Tio Sam e do Sargento Aço. A missão de proteção civil de 1944 reuniu Guardião e Hipólita. Seu nome permanece entre os dez Combatentes da formação final de 1945.",
+ "Robotman I":"Na formação inaugural, Robotman atuou ao lado de Guardião e dos dois Bullet. Continuou em serviço depois da guerra. O documento 03 registra sua morte em serviço em 1955.",
+ "Comandante Aço":"Hank Heywood surgiu em 1944. Na relação final da guerra, o Comandante Aço e o Sargento Aço ocupavam vagas diferentes. Ambos continuaram nos Combatentes em 1956."
+});
+chapter("Projeto M · Da pesquisa ao resgate","Projeto M|Comando das Criaturas",{
+ "Mazursky":"Em 1942, integrou o Projeto M com Robert Crane, Roy Lincoln, Matthew Shrieve e o Sargento Aço. O registro situa essa colaboração antes da operação de resgate dirigida por Shrieve no ano seguinte.",
+ "Robert Crane":"O documento 02 vincula Crane ao Projeto M em 1942. A missão reuniu participantes de formações diferentes. A lista nominal de 1943 registra outra equipe na operação de contenção.",
+ "Matthew Shrieve":"Participou do Projeto M em 1942 e assumiu o comando da missão do Comando das Criaturas em 1943. Voltou da operação com uma baixa na equipe, Vincent Velcoro.",
+ "Warren Griffith":"A missão de 1943 colocou Griffith sob o comando de Shrieve. Ele integrou o grupo de seis participantes enviado para resgate e contenção. O comando foi encerrado ao fim da operação.",
+ "Vincent Velcoro":"Velcoro partiu com os cinco companheiros da missão de 1943. Morreu durante a operação de resgate e contenção. É a baixa nominal registrada para o Comando das Criaturas.",
+ "Elliot Taylor":"Taylor participou da missão de 1943 ao lado de Griffith, Velcoro, Myrna Rhodes e G.I. Robot. O encerramento da operação sob Shrieve também encerrou aquela formação.",
+ "Myrna Rhodes":"O nome de Myrna aparece no registro da operação de contenção de 1943. Sob Shrieve, participou da missão em que morreu Vincent Velcoro. O arquivo não lhe atribui uma transferência permanente.",
+ "G.I. Robot":"A lista de 1943 inclui G.I. Robot entre os seis participantes da operação conduzida por Shrieve. Seu registro fica separado da cadeira ocupada por Robotman I nos Combatentes."
+});
+chapter("A frente de proteção civil","All-Star Squadron|Fim da guerra",{
+ "Woman in Red":"A revisão do elenco situa sua estreia na França em 1935. Participou da missão de Hipólita em 1944 e da cooperação internacional. Essa última operação figura no registro de sua morte.",
+ "Sir Justin":"Estreou em 1943 como homem de sua própria época. No ano seguinte, Hipólita o convocou para proteger civis ao lado de Wing, Miss Fury e integrantes dos Combatentes.",
+ "Liberator":"O francês surgiu no contingente internacional de 1942. Morreu em 1944 na missão de proteção civil de Hipólita. A proposta de um sucessor francês em 1957 preserva essa morte.",
+ "Captain Battle":"O combatente britânico apareceu em 1942. Dois anos depois, morreu na operação All-Star Squadron com Wing e Liberator. O ingresso juvenil proposto para Captain Battle Jr. pertence ao pós-guerra."
+});
+chapter("As origens da cooperação internacional","Guardiões Globais|Crise Cósmica",{
+ "Blackhawk":"O piloto polonês Janos Prohaska atuou na guerra a partir de 1943. Em 1962, a ONU o escolheu para conduzir a primeira formação dos Guardiões Globais, quase vinte anos depois de sua estreia.",
+ "Green Turtle":"O representante chinês aparece na expansão internacional de 1942. Participou do socorro de 1948 e integrou os Guardiões em 1962. Sua identidade civil permanece reservada.",
+ "Flame":"Gaurav Prasad, da Índia, aparece nos registros de 1936. Participou da fundação dos Guardiões Globais. A morte registrada para Flame em 1985 exige distinguir a identidade civil antes de aceitar a sucessão proposta para 1970.",
+ "Daredevil":"Bart Hill estreou como representante australiano em 1940. Participou do socorro internacional de 1948. Na formação de 1962, dividiu a representação australiana com William Taylor.",
+ "André Chavard":"O Mosqueteiro francês iniciou a carreira em 1943. Entrou nos Guardiões Globais em 1962 e deixou a atividade em 1964. A embaixada de Paris, aberta em 1975, recebeu outro Mosqueteiro.",
+ "William Taylor":"O australiano começou como Ranger independente em 1946. A adesão à equipe de Blackhawk veio em 1962. O documento 04 propõe sua aposentadoria em 1968 e a morte em 1995.",
+ "Giovanni Rossi":"O Legionário italiano estreou em 1950. Doze anos depois, integrou a primeira equipe da ONU. O documento 04 encerra sua carreira em 1970 e situa sua morte em 1998.",
+ "Bushmaster":"Bernal Rojas integrou a primeira formação da ONU como representante venezuelano. O registro da Crise de 1985 o inclui entre os mortos da emergência cósmica."
+});
+chapter("Sociedade e Combatentes · O pós-guerra","Pós-guerra|Suspensão|Segunda era",{
+ "Johnny Chambers":"Johnny Quick entrou nos Combatentes em 1949, segundo a revisão 04. A filiação à Sociedade foi descartada. O documento 18 situa sua morte em serviço em 1973.",
+ "Libby Lawrence":"Liberty Belle estreou em 1949 e entrou na Sociedade depois que Rex Tyler se aposentou. Seu nome continuava na formação suspensa de 1956. A morte em 1979 é uma proposta editorial.",
+ "Rex Tyler":"O primeiro Homem-Hora surgiu em 1938 e ajudou a fundar a Sociedade. A aposentadoria de 1950 abriu a vaga de Liberty Belle. Rex Stewart pertence à geração de Warhawk e tem outra história.",
+ "Richard Occult":"As investigações sobrenaturais com Rose Psychic antecederam a entrada na Sociedade em 1939. Richard deixou a atividade em 1943. Charles M. McNider ocupou sua vaga.",
+ "Amazing-Man":"Will Everett aparece na revisão da guerra em 1943. A perda do anel de Alan Scott em 1952 abriu uma vaga para ele. Amazing-Man permaneceu na formação suspensa da Sociedade em 1956.",
+ "Slam Bradley":"A morte de Raven em 1940 coincide com o afastamento de Slam das missões de maior risco. O registro consolidado propõe uma morte natural em 1972.",
+ "Santiago Vargas":"O primeiro El Gaucho começou na Argentina em 1940 e se aposentou em 1958. A carreira independente terminou antes da fundação da equipe da ONU em 1962.",
+ "Manhunter":"Paul Kirk aparece entre as estreias de 1940. Entrou nos Combatentes quando o Homem-Boneco se aposentou. Sua saída em 1957 coincidiu com o início da segunda era heroica."
+});
+chapter("Aliança · Comando e inteligência","Aliança da Justiça|Xeque-Mate|Esquadrão Suicida|The Janus Directive",{
+ "Rick Flag Sr.":"Em 1942, comandou a missão Força-Tarefa X. Quando os Combatentes se tornaram Aliança em 1963, assumiu a estrutura permanente do Esquadrão. A formação de 1987 pertence à etapa de Flag Jr.",
+ "Flag Jr.":"Waller o reuniu ao Esquadrão em 1987. Em 1989, Flag investigou a infiltração de Kobra. Dez anos mais tarde, o comando operacional da Aliança passou a ele depois da crise envolvendo Waller.",
+ "Harry Stein":"A formação de Xeque-Mate em 1972 reuniu Stein, Faraday, Waller e o Sargento Aço. A divisão nasceu dentro da estrutura governamental formada pela Aliança da Justiça.",
+ "King Faraday":"King aparece em Xeque-Mate desde 1972. Seu sobrenome também surge em Divine Right, mas o arquivo estabelece o parentesco apenas entre Max e Jenny Faraday.",
+ "Pistoleiro":"Waller reuniu o Pistoleiro ao Esquadrão em 1987. A batalha de 2023 volta a mencionar seu nome entre as possíveis baixas. O documento 12 mantém seu destino em revisão.",
+ "Bumerangue":"Entrou na equipe de Waller em 1987. A crise de 2019 aparece no documento 10 como o fim da carreira do Capitão Bumerangue, entre as baixas daquele ano.",
+ "Vertigo":"Vertigo participou da formação de 1987, ao lado de Magia e Plastique. O quadro de 1988 ainda registra sua presença no Esquadrão durante a crise da Invasão.",
+ "Magia":"Magia integrou a convocação de Amanda Waller em 1987. No ano seguinte, seu nome continuou na formação liderada por Flag Jr. durante a Invasão.",
+ "Plastique":"Em 1987, Waller a reuniu a uma equipe que incluía Multiplex. O documento 08 situa a morte dos dois durante a Invasão do ano seguinte.",
+ "Nevasca":"Nevasca participou da equipe de 1987 e voltou a figurar no quadro do Esquadrão em 1988. A formação desse ano já refletia as perdas sofridas durante a Invasão.",
+ "Multiplex":"O recrutamento de 1987 colocou Multiplex sob a direção de Waller. O documento 08 registra sua morte em 1988, durante a ofensiva dos Dominadores e seus aliados."
+});
+chapter("As embaixadas · Europa","Liga Europa|Invasão|Dissolução",{
+ "Godiva":"A carreira de Godiva na Liga Europa começou na formação de Paris em 1975. Treze anos depois, ela e Beth Chapel morreram na Invasão. O catálogo internacional conserva a participação histórica de Godiva.",
+ "Cavaleiro II":"O segundo Cavaleiro integrou o núcleo europeu de 1975. A relação da Invasão de 1988 ainda o coloca ao lado do Capitão Átomo e de Beth Chapel. Percy Sheldrake, seu predecessor, morreu em 1960.",
+ "Mosqueteiro II":"Luc Laurent já ocupava o posto na inauguração da embaixada de Paris. André Chavard, primeiro Mosqueteiro, havia se aposentado em 1964. O segundo aparece também nas escalações europeias dos anos 1990.",
+ "Homem-Animal":"Em 1975, ajudou a formar a Liga Europa. Permaneceu na estrutura europeia durante a passagem para o novo século. O documento 10 situa sua morte na crise de 2019.",
+ "Jesse Quick":"A relação europeia de 1988 inclui Jesse com Beth e o Mosqueteiro II. Voltou a figurar nas listas dos anos 1990 e passou aos Guardiões Globais com o encerramento das embaixadas."
+});
+chapter("As embaixadas · África","Liga África|Crise Cósmica|Dissolução",{
+ "Vixen":"Em 1978, Vixen participou da formação africana. Transferiu-se aos Guardiões Globais em 2019. Em 2024, assumiu uma das doze vagas da nova Liga.",
+ "Amazing-Man II":"O segundo titular integrou a Liga África de 1978. A Crise Cósmica de 1985 encerrou sua carreira. O terceiro Amazing-Man figura mais tarde na relação dos Guardiões.",
+ "Impala":"Na formação africana de 1978, Impala trabalhou com Vixen, Isis e Freedom Beast. Morreu na Crise Cósmica de 1985, sete anos depois da criação da embaixada.",
+ "Doutor Névoa":"A embaixada africana contou com o Doutor Névoa na formação de 1978. O documento 10 registra sua morte em 2019, ano em que a crise internacional pôs fim às embaixadas.",
+ "Senhor Incrível II":"O segundo Senhor Incrível integrou a Liga África. Em 2000, trabalhou com Oráculo para impedir o colapso orbital causado por Solaris. Em 2019, passou aos Guardiões Globais.",
+ "Freedom Beast":"Freedom Beast aparece na primeira formação da Liga África com Vixen e o Tigre de Bronze. A atividade institucional da embaixada terminou em 2019. A relação de 1978 não fixa uma data individual de saída.",
+ "Isis":"O primeiro quadro da Liga África reuniu oito integrantes, entre eles Isis e o Doutor Névoa. O vínculo documentado pertence à expansão regional da Liga iniciada na década de 1970.",
+ "Tigre de Bronze":"O Tigre de Bronze passou pela formação africana de 1978 e pelo comando do Esquadrão em 1999. O documento 12 situa sua transferência para os Guardiões Globais depois de Reino do Amanhã."
+});
+chapter("As embaixadas · China","Liga China|Crise Cósmica|Rei Arthur",{
+ "Médico Perfeito":"Em 1979, integrou a primeira formação da Liga China. Seu registro pertence ao período em que a Liga estabeleceu núcleos regionais depois das experiências de Paris, Brasil e África.",
+ "General de Ferro":"August General in Iron integra a lista de fundadores da embaixada chinesa em 1979. A baixa em 2023 e a atribuição do manto a um segundo titular em 2025 seguem em avaliação.",
+ "Arqueiro Celestial":"O quadro de 1979 coloca o Arqueiro Celestial na embaixada chinesa. A identidade pertence ao elenco regional e segue separada da linha de sucessão de Oliver Queen.",
+ "Senhor do Trovão":"Thunderlord é o nome internacional do integrante da formação chinesa de 1979. A Crise de 1985 o inclui entre os mortos. Sua trajetória termina antes da reconstrução das embaixadas.",
+ "Jade":"Jade participou da primeira formação da Liga China em 1979 ao lado do Senhor do Trovão e de Judomaster II. Esse vínculo corresponde à fase de expansão das embaixadas.",
+ "Judomaster II":"O segundo Judomaster integrou a formação chinesa. Em 2021, aparece entre os integrantes do Batalhão que Magog passou a comandar, depois da dissolução das equipes regionais.",
+ "Samurai":"Samurai aparece no núcleo chinês de 1979 com Sol Nascente. O cadastro o situa na era das embaixadas, separado das figuras históricas do Japão feudal.",
+ "Sol Nascente":"Rising Sun aparece como Sol Nascente na formação de 1979. O documento 10 registra sua possível morte em 2023 como proposta. O nome permanece distinto do japonês Sunburst.",
+ "Grace Choi":"Em 1998, quando Ryan Choi se transferiu para a Liga central, Grace ingressou na embaixada chinesa. Em 2019, seguiu para os Guardiões Globais. O sobrenome compartilhado não estabelece parentesco."
+});
+chapter("Titãs · A turma de 2026","Titãs renascem",{
+ "Terry McGinnis":"Terry treina com Estelar e Mutano na turma de 2026. A proposta de nascimento em 2009 o coloca aos dezessete anos nesse período. A sucessão de Batman é uma hipótese futura, condicionada à saída de Damian.",
+ "Kai-Ro":"O nascimento proposto em 2011 coloca Kai-Ro entre os mais jovens da turma. Em 2026, treina com os Titãs enquanto Jo recebe o setor 2814. Um possível mandato de Lanterna pertence ao futuro.",
+ "Max Gibson":"A geração de Max nasceu depois da guerra de Rann e Thanagar. A proposta situa seu nascimento em 2008. Em 2026, integra a turma que Estelar e Mutano recebem na divisão juvenil da Liga.",
+ "Micron":"Micron aparece nos resgates de 2021 com Gear e Mareena. Cinco anos depois, passa a integrar a formação orientada por Estelar e Mutano. A cronologia propõe 2007 para seu nascimento.",
+ "Mareena":"A atuação nos resgates de 2021 antecede a entrada nos Titãs. Em 2026, Mareena integra a equipe juvenil. A identidade de Aquagirl continua como possibilidade de sucessão futura.",
+ "Warhawk":"Rex Stewart participou dos resgates de 2021 e entrou nos Titãs em 2026. O documento 10 propõe John Stewart e Shayera Hol como pais. O primeiro Homem-Hora, Rex Tyler, pertence à geração de 1939.",
+ "Gear":"Em 2021, Gear trabalhou nos resgates com Super Choque e outros jovens. O documento 10 propõe 2007 como ano de nascimento. Em 2026, integra o programa juvenil da Liga.",
+ "Zeta":"O androide Zeta entrou na formação de 2026 com Max, Terry, Kai-Ro e os demais jovens. O registro o identifica pela natureza artificial e mantém em aberto o ano de ativação."
+});
+chapter("O laboratório de Cadmus","Cadmus|Batalhão da Justiça|Reino do Amanhã",{
+ "Long Shadow":"Long Shadow denunciou os experimentos dos quais ele próprio havia participado em 2015. A dissolução das estruturas regionais levou parte dos heróis à ONU. O documento 11 situa Long Shadow nos Guardiões Globais.",
+ "Wind Dragon":"Wind Dragon aparece em 2015 na turma de Cadmus conhecida como Ultimen. A denúncia de Long Shadow tornou pública a origem experimental do grupo.",
+ "Juice":"Entre os jovens de Cadmus identificados em 2015, Juice divide a origem experimental com Wind Dragon e Shifter. O documento 17 confirma essa procedência sem lhe atribuir o comando do grupo.",
+ "Shifter":"Integrante da geração dos Ultimen, Shifter aparece no levantamento dos experimentos revelados em 2015. A última referência nominal de origem é a revisão do documento 17.",
+ "Downpour":"Downpour integra a lista dos Ultimen submetidos aos experimentos de Cadmus. A denúncia feita em 2015 por Long Shadow liga os cinco integrantes à mesma instituição.",
+ "Galatea":"Cadmus produziu Galatea como clone distinto de Kara. Em 2021, ela aparece na formação do Batalhão. Sua possível morte na batalha de 2023 permanece como proposta do documento 12."
+});
+chapter("Reino do Amanhã · O Batalhão","Magog|Kansas|Reino do Amanhã",{
+ "Alloy":"Alloy integrou o Batalhão de Magog em 2021. No desastre do Kansas, sobreviveu à explosão que matou Tim Zanetti. O documento 12 distingue seu destino do de Conner, morto durante o resgate.",
+ "Pacificador II":"O segundo Pacificador serviu na força comandada por Magog em 2021. A presença de seu nome na formação antecede o desastre do Kansas. O registro do Batalhão não lhe atribui uma baixa confirmada."
+});
+chapter("A geração do Aço","Morte de Superman|Reino do Amanhã",{
+ "John Henry Irons":"A revisão 04 situa seu nascimento em 1970. John apareceu como Aço em 1992, após o combate de Kal-El com Doomsday. Em 2022, esteve na Liga de emergência. A morte em 2023 continua proposta.",
+ "Natasha Irons":"A proposta de 2024 reserva a Natasha o segundo posto de Aço. A sucessão depende do encerramento da carreira de John Henry Irons. O documento 12 ainda trata o destino dele como hipótese."
+});
+chapter("Uma vaga compartilhada · Nuclear","Nova geração|Reino do Amanhã",{
+ "Ronnie Raymond":"Ronnie integra a primeira identidade de Nuclear com Martin Stein. A Aliança contou com Nuclear na década de 1970 e o Batalhão o mobilizou durante a crise posterior. A baixa de 2023 aguarda confirmação.",
+ "Martin Stein":"Martin ocupa com Ronnie a primeira posição da sucessão Nuclear. O documento 11 distingue os dois participantes da identidade compartilhada. A revisão seguinte mantém o desfecho da batalha como proposta.",
+ "Jason Rusch":"O documento 12 propõe Jason como segundo Nuclear em 2024. Enquanto a saída da dupla anterior não for confirmada, o registro indica candidatura e evita atribuir dois titulares simultâneos."
+});
+chapter("Tempo e tecnologia · Legados contemporâneos","Reconstrução|Reino do Amanhã",{
+ "Michael Jon Carter":"O Gladiador Dourado estreou em 1986 com recursos de sua própria época. Participou da Liga de emergência em 2022. A morte em 2023 permanece uma hipótese da revisão 12.",
+ "Daniel Carter":"A proposta de sucessão situa Daniel em 2026, depois de Michael Jon Carter. Sua candidatura é contemporânea à Era Absoluta e depende da saída do primeiro Gladiador Dourado."
+});
+chapter("Os novos postos de Gotham","Queda do Morcego|Dissolução|Reino do Amanhã",{
+ "Helena Wayne":"O documento 12 propõe Helena como filha de Bruce Jr. e possível Caçadora II em 2025. A passagem exige resolver primeiro a situação de Helena Bertinelli. A filiação e a estreia continuam em avaliação.",
+ "Michael Lane":"A proposta para 2025 coloca Michael depois de Jean-Paul Valley na linha de Azrael. A formação de 2019 ainda registra o primeiro titular nos Renegados. O destino de Jean-Paul em 2023 permanece em revisão."
+});
+chapter("A noite de 2009","Noite Mais Densa|Brightest Day",{
+ "Yolanda":"A segunda Pantera integrou a Liga Brasil em 1977. Morreu durante a Noite Mais Densa em 2009. A equipe passou por nova formação com Tom como terceiro titular.",
+ "Tom":"A morte de Yolanda em 2009 permitiu a passagem do legado de Pantera a Tom. O terceiro titular aparece no Brasil durante a crise de 2017, ao lado de Fogo e Jaime.",
+ "Rick Tyler":"Rick sucedeu Rex Tyler como Homem-Hora. O segundo titular morreu durante a Noite Mais Densa em 2009. A reconstrução do ano seguinte preservou sua morte e a sucessão de Matthew.",
+ "Matthew Tyler":"Depois da morte de Rick, Matthew assumiu Homem-Hora III. A formação do Batalhão registrada no documento 11 o situa na força governamental antes da batalha de 2023."
+});
+chapter("A dupla de Paris · Raposa Escarlate","Expansão internacional|A nova Liga",{
+ "Vivian":"A primeira Raposa Escarlate começou em 1987. Sua morte em 1996 encerrou o mandato de nove anos. Constance assumiu o posto a partir dessa perda.",
+ "Constance":"Constance sucedeu Vivian em 1996. Como segunda Raposa Escarlate, aparece entre os agentes encaminhados aos Guardiões Globais na redistribuição de 2024."
+});
+chapter("A geração de 1997","Justiça Jovem|Dissolução",{
+ "Amazona":"Entrou na Justiça Jovem sob a orientação de Cyborg e Troia. Em 2019, após o encerramento do programa, integrou a formação temporária dos Titãs liderada por Estelar.",
+ "Segredo":"A formação de 1997 reuniu Segredo, Impulso, Robin, Superboy, Amazona e Flechette. O vínculo com os dois mentores pertence ao período em que os Titãs adotaram o nome Justiça Jovem.",
+ "Flechette":"A lista de 1997 situa Flechette na primeira turma da Justiça Jovem. Essa fase da organização juvenil veio depois da Corporação Infinito e dos Titãs. A data de saída individual permanece em aberto."
+});
+chapter("Os primeiros investigadores","Novos vigilantes|Renegados|Crise Final",{
+ "Metamorfo":"Metamorfo integrou a equipe urbana de 1966. Em 1969, ocupou a vaga de Carter na Liga. Voltou a combater ao lado do Marciano na Crise Final, quando ambos morreram.",
+ "Judomaster":"Hadley Jagger estreou em 1961. O primeiro Judomaster aparece entre os combatentes da estrutura governamental. Na fase das embaixadas, o segundo titular ocupou uma vaga na Liga China."
+});
+chapter("A guerra de duas gerações","Stormwatch|Change or Die|Authority",{
+ "The High":"Em 1997, The High tentou reorganizar a sociedade por meio da ação metahumana. Henry Bendix sabotou a iniciativa. O confronto marcou a época em que Angela Spica assumiu a identidade de Engenheira.",
+ "Rose Tattoo":"Rose Tattoo aparece no conflito de 1996 em torno de Stormwatch Black. A crise também envolveu Kaizen Gamorra e a unidade clandestina formada por Jenny Sparks, Swift e Hawksmoor.",
+ "Ladytron":"Em 2025, Ladytron ocupava uma das posições supervisionadas por Jackson King na Authority. A equipe central operava acima das duas divisões, Stormwatch e WildC.A.T.s.",
+ "Battalion":"Battalion integrou a primeira força orbital sob Bendix em 1986. O codinome individual permanece separado do nome coletivo Batalhão da Justiça, comandado por Magog em 2021.",
+ "Fuji":"A formação inaugural de Stormwatch em 1986 incluiu Fuji e Winter. Após o encerramento das embaixadas em 2019, Fuji passou à estrutura de cooperação internacional dos Guardiões."
+});
