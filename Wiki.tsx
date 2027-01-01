@@ -1,3 +1,4 @@
+import {sketches} from "./sketches";
 import {histories,proposedNames} from "./histories";
 import {houses} from "./households";
 import {useRef,useState,useEffect} from "react";
@@ -33,6 +34,7 @@ export function RecordButton({name,open,compact=false}:{name:string;compact?:boo
  <button onClick={()=>dialog.current?.close()}>Fechar ficha</button></div>
  <small>DC REIMAGINED · TERRA ÚNICA</small>
  <h2 ref={heading} tabIndex={-1}>{current}</h2>
+ {sketches[current]&&<p className="draft-notice">Proposta de enredo · Fora da cronologia aprovada. Consulte os registros abaixo para os dados de origem.</p>}
  {bio&&<><h3>{bio.theme}</h3><p>{bio.story}</p></>}
  {entry&&<details key={current} open={!bio}><summary>Identidade e registros</summary>
  <ul>{entry.slice(1).map(line=><li key={line}>{line}</li>)}</ul></details>}
@@ -92,19 +94,21 @@ export function FamilyIndex({open}:Props){
 export function HistoryIndex({open}:Props){
  const [search,setSearch]=useState("");
  const [mode,setMode]=useState("Todas");
+ const [limit,setLimit]=useState(36);
  const list=Object.entries(histories).filter(([name,bio])=>
- (mode==="Todas"||proposedNames.has(name)===(mode==="Propostas"))&&
+ (mode==="Todas"||mode===(sketches[name]?"Sinopses":proposedNames.has(name)?"Propostas":"Trajetórias"))&&
  normalize([name,bio.theme,bio.story,...bio.appearances,...bio.connections].join(" ")).includes(normalize(search.trim()))
  ).sort(([a],[b])=>a.localeCompare(b,"pt-BR"));
  return <section className="directory"><h2>Histórias individuais</h2>
- <p>Consulte as trajetórias da Terra única. As biografias do documento 19 conservam o status de proposta.</p>
- <label>Buscar pessoa, manto ou evento <input type="search" value={search} onChange={e=>setSearch(e.target.value)}/></label>
- <div className="filters">{["Todas","Trajetórias","Propostas"].map(m=>
- <button key={m} aria-pressed={mode===m} onClick={()=>setMode(m)}>{m}</button>)}</div>
+ <p>Consulte as trajetórias da Terra única. As propostas biográficas vêm do documento 19. As sinopses são ideias inéditas, separadas da cronologia.</p>
+ <label>Buscar pessoa, manto ou evento <input type="search" value={search} onChange={e=>{setSearch(e.target.value);setLimit(36)}}/></label>
+ <div className="filters">{["Todas","Trajetórias","Propostas","Sinopses"].map(m=>
+ <button key={m} aria-pressed={mode===m} onClick={()=>{setMode(m);setLimit(36)}}>{m}</button>)}</div>
  <p role="status">{list.length} de {Object.keys(histories).length} histórias</p>
- <div className="grid">{list.map(([name,bio])=><article key={name}>
+ <div className="grid">{list.slice(0,limit).map(([name,bio])=><article key={name}>
  <small>{bio.theme}</small><h3>{name}</h3>
- <p>{proposedNames.has(name)?bio.story:bio.story.split(/(?<=\.) (?=[A-ZÁÉÍÓÚ])/)[0]}</p>
+ <p>{proposedNames.has(name)||sketches[name]?bio.story:bio.story.split(/(?<=\.) (?=[A-ZÁÉÍÓÚ])/)[0]}</p>
  <RecordButton name={name} open={open}/>
- </article>)}</div></section>
+ </article>)}</div>
+ {limit<list.length&&<button onClick={()=>setLimit(limit+36)}>Mostrar mais histórias</button>}</section>
 }
