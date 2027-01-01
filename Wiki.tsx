@@ -1,3 +1,4 @@
+import {houses} from "./households";
 import {useRef,useState,useEffect} from "react";
 import {byTitle,villains,villainRows} from "./villains";
 import {people,normalize,families,uniforms} from "./people";
@@ -7,7 +8,7 @@ import "./wiki.css";
 
 const peopleByName=new Map(people.map(p=>[p[0],p]));
 type Props={open:(n:number)=>void};
-export function RecordButton({name,open}:{name:string}&Props){
+export function RecordButton({name,open,compact=false}:{name:string;compact?:boolean}&Props){
  const dialog=useRef<HTMLDialogElement>(null);
  const heading=useRef<HTMLHeadingElement>(null);
  const [path,go]=useState<string[]>([]);
@@ -25,7 +26,7 @@ export function RecordButton({name,open}:{name:string}&Props){
  const link=(n:string)=>peopleByName.has(n)||villains[n]?
  <button key={n} onClick={()=>go([...path,n])}>{n}</button>:<span key={n}>{n}</span>;
  return <>
- <button onClick={()=>go([name])}>Abrir ficha de {name}</button>
+ <button onClick={()=>go([name])} aria-label={"Abrir ficha de "+name}>{compact?name:"Abrir ficha de "+name}</button>
  {path.length>0&&<dialog ref={dialog} className="dossier" aria-label={"Ficha de "+current} onClose={()=>go([])}>
  <div className="controls">{path.length>1&&<button onClick={()=>go(path.slice(0,-1))}>← Voltar a {path.at(-2)}</button>}
  <button onClick={()=>dialog.current?.close()}>Fechar ficha</button></div>
@@ -63,3 +64,27 @@ export default function VillainIndex({open}:Props){
  </article>)}</div></section>
 }
 
+export function FamilyIndex({open}:Props){
+ const [query,set]=useState("");
+ const [only,filter]=useState(false);
+ const groups=houses.map(h=>{
+  const rows=h.keys.map(key=>families.find(r=>r[0]===key)!)
+   .filter(row=>!only||row[2].includes("proposta"));
+  return {...h,rows};
+ }).filter(h=>h.rows.length&&normalize([h.title,h.subtitle,h.story,...h.rows.flat()].join(" ")).includes(normalize(query.trim())));
+ return <section className="directory"><h2>Famílias da Terra única</h2>
+ <p>Escolha um nome para acompanhar sua história e consultar os demais vínculos familiares.</p>
+ <label>Pesquisar família ou pessoa <input type="search" value={query} onChange={e=>set(e.target.value)}/></label>
+ <button aria-pressed={only} onClick={()=>filter(!only)}>Somente filiações propostas</button>
+ <p role="status">{groups.length} de {houses.length} famílias</p>
+ <div className="family-grid">{groups.map(h=><article key={h.title}>
+ <small>{h.subtitle}</small><h3>{h.title}</h3><p>{h.story}</p>
+ {h.rows.map(([child,parents,kind])=><div key={child} className="kin">
+ <small>{kind}</small>
+ <div className="relations"><RecordButton compact name={child} open={open}/>
+ <span aria-hidden="true">↔</span>
+ {parents.split(" e ").map(n=><RecordButton key={n} compact name={n} open={open}/>)}</div>
+ </div>)}
+ </article>)}</div>
+ </section>
+}

@@ -94,3 +94,10 @@ test("fichas de antagonistas e vínculos com acontecimentos",()=>{
  }
  expect(villains.Terra.appearances).toEqual(["Contrato de Judas"]);
 });
+import {houses} from "./households";
+test("todos os vínculos têm família e fichas nas duas pontas",()=>{
+ expect(houses.flatMap(h=>h.keys).sort()).toEqual(families.map(f=>f[0]).sort());
+ const names=new Set(people.map(row=>row[0]));
+ for(const [name,related] of families)for(const member of [name,...related.split(" e ")])expect(names.has(member),member).toBe(true);
+ expect(families.find(r=>r[0]==="Christopher Kent")?.[2]).toMatch(/Acolhimento/);
+});

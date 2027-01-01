@@ -11,3 +11,9 @@
 .atlas .relations small{width:100%}
 .atlas .dossier button{max-width:100%;white-space:normal;overflow-wrap:anywhere}
 body:has(.dossier[open]){overflow:hidden}
+.atlas .family-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26rem),1fr));gap:1.25rem;align-items:start}
+.atlas .family-grid article{display:block;background:#122137;border:1px solid #455262;border-radius:12px;padding:clamp(16px,3vw,30px);color:#edf1f6}
+.atlas .family-grid h3{font:700 27px/1.2 Georgia,serif;color:#fff;margin:.5em 0}
+.atlas .family-grid small{color:#edc783}
+.atlas .kin{margin-top:1em;border-top:1px solid #455262;padding-top:.8em}
+.atlas .kin button{white-space:normal;overflow-wrap:anywhere;max-width:100%}
