@@ -38,7 +38,7 @@ profile("Terra","O fim de uma aliança",
  ["Contrato de Judas"],["Troia","Mutano"]);
 profile("Defile","A disputa de 1995",
  "Defile e Helspont disputaram o controle de tecnologia kherubim e daemonita. A rivalidade mobilizou WildC.A.T.s e Stormwatch. Union, Backlash, Deathblow e o Xeque-Mate também intervieram, ampliando a operação para além das duas forças alienígenas.",
- ["WildStorm Rising"],["Helspont","Union","Backlash"]);
+ ["WildStorm Rising"],["Helspont","Union","Marc Slayton"]);
 profile("Parallax","A última guerra de Hal Jordan",
  "Em 1994, Hal Jordan assumiu a identidade de Parallax. A guerra de Zero Hora custou a vida de Hal, Kent Nelson, Ted Knight e Hector Hall. Quando John Stewart perdeu o anel, Kyle Rayner recebeu o setor. A passagem para Kyle preservou a sequência histórica dos Lanternas.",
  ["Zero Hora"],["Hal Jordan","John Stewart","Kyle Rayner","Kent Nelson"]);

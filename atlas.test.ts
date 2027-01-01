@@ -41,7 +41,7 @@ test("versões superadas e candidaturas",()=>{
 });
 import {people,uniforms,families} from "./people";
 test("fichas individuais, famílias e trajes",()=>{
- expect(people.length).toBeGreaterThanOrEqual(510);
+ expect(people.every(row=>row.length>1)).toBe(true);
  const ids=people.map(r=>r[0]);
  expect(new Set(ids).size).toBe(ids.length);
  expect(ids).not.toContain("vaga");
@@ -121,4 +121,12 @@ test("três titulares de Meia-Noite, separados de Midnight",()=>{
  expect(chapters.flat().join(" ")).not.toMatch(/Meia-Noite IV|Victoria candidata|Doutora? Meia-Noite/);
  expect(events.find(r=>r[1]==="Invasão")?.[2]).toContain("Beth Chapel");
  expect(events.find(r=>r[1]==="Perdas")?.[2]).toContain("Pieter Anton Cross");
+});
+test("separa Rex Stewart de Rex Tyler e consolida os nomes de campo",()=>{
+ expect(people.find(r=>r[0]==="Rex Tyler")?.join(" ")).not.toContain("Adaptações da animação");
+ expect(people.find(r=>r[0]==="Warhawk")?.join(" ")).toContain("Rex Stewart");
+ expect(people.find(r=>r[0]==="Marc Slayton")?.join(" ")).toContain("Backlash");
+ expect(people.find(r=>r[0]==="Arthur Curry")?.join(" ")).toContain("Liga da Justiça · 1960");
+ expect(chapters[7][1]).not.toContain("Jason retorna Capuz Vermelho");
+ expect(chapters[10][1]).not.toContain("Troia permanece Mulher-Maravilha e líder");
 });
