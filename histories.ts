@@ -115,3 +115,100 @@ write("Beth Chapel","Meia-Noite II · A embaixada de Paris",
 write("Pieter Anton Cross","Meia-Noite III · O último titular",
  "Pieter Anton Cross assumiu em 1989, no ano seguinte à morte de Beth. Em 1994 passou a integrar a Liga Europa e continuou a servir na embaixada no novo milênio. Sobreviveu à dissolução da estrutura regional em 2019. Sua aposentadoria, em 2020, encerrou a história dos três Meia-Noite.",
  "Perdas|Dissolução|Batalhão da Justiça","Charles M. McNider|Beth Chapel");
+
+write("Jay Garrick","Flash I · Da fundação ao último resgate",
+ "Em 1938, Jay surgiu entre os pioneiros da primeira geração. No ano seguinte, sentou-se à mesa de Hipólita. Quando a Crise de 1985 exigiu o retorno de antigos aliados, Jay voltou para a emergência. Morreu em 2009, na Noite Mais Densa, décadas depois de Barry ter assumido o nome Flash.",
+ "Primeira geração|Sociedade da Justiça|Crise Cósmica|Noite Mais Densa","Barry Allen|Alan Scott|Hipólita");
+write("Barry Allen","Flash II · O último setembro",
+ "Barry estreou em 1959 e esteve entre os doze fundadores da Liga. Em 1983, partiu com Hal para investigar uma ameaça no espaço. Wally assumiu sua vaga. Dois anos depois, Barry morreu protegendo o sistema solar. A guerra de 2011 ocorreu sem qualquer intervenção temporal do velocista.",
+ "Novos legados|Liga da Justiça|Ameaça espacial|Crise Cósmica","Jay Garrick|Wally West|Hal Jordan");
+write("Wally West","Flash III · A cadeira de Barry",
+ "Entre os jovens Titãs, Wally correu como Kid Flash. Em 1983, recebeu a vaga de Barry na Liga quando o veterano partiu para o espaço. A morte de Barry em 1985 encerrou a possibilidade de retorno do mentor. O legado seguiu até a passagem a Bart em 2011.",
+ "Titãs|Ameaça espacial|Crise Cósmica|Ponto de Ignição","Barry Allen|Bart Allen");
+write("Alan Scott","Lanterna Verde I · Um anel perdido",
+ "Alan integrou a Sociedade desde a fundação. Em 1952, a perda do anel e da bateria encerrou sua carreira. Amazing-Man recebeu a vaga na equipe, enquanto o setor aguardava um novo Lanterna. Alan voltou sem o anel durante a Crise de 1985 e morreu na Noite Mais Densa.",
+ "Sociedade da Justiça|O fim do primeiro Lanterna|Crise Cósmica|Noite Mais Densa","Amazing-Man|Hal Jordan|Jay Garrick");
+write("Hal Jordan","Lanterna Verde · Da Liga a Parallax",
+ "Em 1959, Hal ocupou o setor que Alan deixara. A investigação de 1983 abriu espaço para John Stewart na Liga. Durante Millennium, Hal voltou a investigar como veterano. Em 1994, assumiu a identidade de Parallax e morreu na guerra interplanetária de Zero Hora.",
+ "Novos legados|Ameaça espacial|Millennium|Zero Hora","Alan Scott|John Stewart|Parallax");
+write("John Stewart","Lanterna Verde · A defesa do setor",
+ "Quando Hal partiu com Barry em 1983, John ocupou uma vaga na Liga. Em Millennium, a responsabilidade pelo setor já era sua. Depois de perder o anel na época de Zero Hora, viu Kyle assumir a função. A proposta familiar do documento 10 liga John e Shayera a Rex Stewart.",
+ "Ameaça espacial|Millennium|Zero Hora","Hal Jordan|Kyle Rayner|Warhawk");
+write("Kyle Rayner","Lanterna Guardião · Depois de Oa",
+ "Kyle sucedeu John na crise de 1994. Durante a Noite Final, ajudou a preservar populações ameaçadas pelo Devorador de Sóis. Em 2007, liderou a resistência contra a tropa de Sinestro. Deixou o setor antes de Jessica assumir e tornou-se Lanterna Guardião em 2016.",
+ "Zero Hora|Noite Final|Guerra do Corpo de Sinestro|Darkseid War","John Stewart|Sinestro|Jessica Cruz");
+write("Simon Baz","Lanterna Verde · Outro setor",
+ "Simon entrou em atividade em 2013, quando Jessica Cruz já defendia o setor 2814. Foi designado para outro setor e manteve esse posto durante a sucessão de 2026. A vaga terrestre de Jessica passou diretamente a Jo Mullein.",
+ "Simon Baz|A Era Absoluta","Jessica Cruz|Jo Mullein");
+write("Ted Knight","Starman I · O fim da primeira carreira",
+ "Ted entrou na Sociedade em 1939. A perseguição política o afastou do campo em 1954. Mikaal assumiu o nome no ano seguinte. Ted colaborou na emergência de 1985 como veterano e morreu na guerra de Zero Hora, em 1994.",
+ "Sociedade da Justiça|Caça às bruxas|Crise Cósmica|Zero Hora","Mikaal Tomas|Kent Nelson");
+write("Mikaal Tomas","Starman II · Os anos de suspensão",
+ "Em 1955, quando Sociedade e Corporação Infinito suspenderam as atividades, Mikaal sucedeu Ted. Manteve o manto até 1970. A saída permitiu que David Knight estreasse como terceiro Starman em 1971.",
+ "Suspensão|Starman — Mikaal Tomas|Power Woman","Ted Knight|David Knight");
+write("David Knight","Starman III · A embaixada brasileira",
+ "David assumiu em 1971, um ano depois da saída de Mikaal. Em 1977, juntou-se a Fogo, Troia e aos demais fundadores da Liga Brasil. Morreu em 1982. Jack recebeu o nome ainda naquele ano.",
+ "Power Woman|Liga Brasil|Legados e ideologia","Mikaal Tomas|Jack Knight|Troia");
+write("Jack Knight","Starman IV · Dois conflitos cósmicos",
+ "A morte de David em 1982 levou Jack ao posto de Starman. Sua carreira atravessou a Crise de 1985 e terminou na guerra entre Rann e Thanagar em 2006. Will Payton assumiu no ano seguinte.",
+ "Legados e ideologia|Crise Infinita|Starman — Will Payton","David Knight|Will Payton");
+write("Will Payton","Starman V · A passagem para Thom",
+ "Em 2007, depois da morte de Jack, Will passou a usar o manto. Encerrou sua atuação em 2023. O fim do mandato abriu caminho para a estreia de Thom em 2024. O encerramento da carreira, por si só, não estabelece uma morte.",
+ "Starman — Will Payton","Jack Knight|Thom Kallor");
+write("Thom Kallor","Starman VI · Um herdeiro contemporâneo",
+ "Thom começou a atuar em 2024, após a saída de Will Payton. Sua origem pertence à época de reconstrução da Liga. Gavyn conserva a identidade cósmica própria e Farris permanece reservado a um período posterior.",
+ "Starman — Will Payton|A nova Liga","Will Payton|Farris");
+write("Wesley Dodds","Sandman I · A cadeira de Carter",
+ "Wesley integrou a Sociedade fundada em dezembro de 1939. Morreu em serviço em 1942. Carter Hall assumiu a vaga na equipe, enquanto o legado de Sandman passou a Sandy. Os dois lugares que Wesley deixou tiveram sucessores diferentes.",
+ "Primeira geração|Sociedade da Justiça|Projeto M","Sandy Hawkins|Carter Hall");
+write("Sandy Hawkins","Sandman · O sobrevivente da Corporação",
+ "Na turma de 1946, Sandy treinou com Dan Dyna-Mite sob a orientação de Hipólita e Lee Travis. Em 1951, sobreviveu à traição de Tigress graças a Dan. A sucessão do nome Sandman liga sua história a Wesley Dodds.",
+ "Corporação Infinito|Traição","Dan Dyna-Mite|Wesley Dodds|Tigress");
+write("Dan Dyna-Mite","Corporação Infinito · A defesa de Sandy",
+ "Dan entrou no grupo juvenil de Hipólita e Lee Travis em 1946. Em 1951, durante a traição de Tigress, morreu protegendo Sandy. Seu nome aparece ao lado do de Dan Garret nos registros porque os dois foram confundidos em versões anteriores.",
+ "Corporação Infinito|Traição","Sandy Hawkins|Tigress|Dan Garret");
+write("Midnight","Combatentes da Liberdade · A primeira formação",
+ "Midnight já atuava em 1936, quando Hipólita retomou a atividade. Em 1941, integrou os Combatentes sob o comando operacional do Sargento Aço. Charles M. McNider só entrou na Sociedade em 1943. A semelhança dos nomes não cria um vínculo sucessório.",
+ "Expansão|Combatentes da Liberdade","Sargento Aço|Charles M. McNider");
+write("Sargento Aço","Comando de campo · Da guerra à Crise",
+ "Em 1941, o Sargento Aço comandava as operações representadas por Tio Sam. Participou do Projeto M e, décadas depois, da formação do Xeque-Mate. Morreu impedindo um confronto por tecnologia alienígena durante a Crise de 1985. Waller assumiu provisoriamente a Aliança.",
+ "Combatentes da Liberdade|Projeto M|Xeque-Mate|Crise Cósmica","Amanda Waller|Tio Sam");
+write("Terry Sloane","Senhor Incrível · A perseguição",
+ "O primeiro Senhor Incrível estreou em 1943 e integrou a Sociedade no fim da guerra. Em 1951, foi assassinado durante uma perseguição. A vaga que ocupava na equipe passou a Al Pratt, o primeiro Átomo.",
+ "Comando das Criaturas|Fim da guerra|Traição","Al Pratt|Charles M. McNider");
+write("Al Pratt","Átomo I · Uma carreira de mentor",
+ "Al estreou em 1941. Dez anos depois, ocupou a cadeira deixada por Terry Sloane na Sociedade. Em 1964, orientou os jovens Titãs ao lado de Ted Grant. O nome Átomo passou a Ray Palmer e, depois, a Ryan Choi.",
+ "Traição|Titãs","Terry Sloane|Ted Grant|Ray Palmer");
+write("Ted Grant","Pantera · Entre a Sociedade e os Titãs",
+ "Ted estreou em 1941 e entrou na Sociedade após a aposentadoria de Greg Saunders. Em 1960, esteve na primeira formação da Liga. Ray Palmer ocupou a vaga em 1961 e Ted voltou à formação de aprendizes com Al Pratt em 1964.",
+ "Liga da Justiça|Novos vigilantes|Titãs","Greg Saunders|Al Pratt|Ray Palmer");
+write("Ray Palmer","Átomo II · Da estreia à transferência",
+ "Em 1961, Ray passou a ocupar a vaga de Pantera na Liga. Permaneceu ligado à equipe durante a reconstrução posterior à Crise. Em 1998, aposentou-se e Ryan Choi deixou a embaixada chinesa para entrar na formação central.",
+ "Novos vigilantes|Rei Arthur","Al Pratt|Ryan Choi");
+write("Ryan Choi","Átomo III · Da China à Liga",
+ "A saída de Ray Palmer abriu a vaga central para Ryan em 1998. Em 2024, Ryan passou aos Guardiões Globais. A semelhança de títulos com Tim Zanetti provocou confusão nos relatos do Kansas. Ryan pertence à sucessão iniciada por Al Pratt.",
+ "Rei Arthur|A nova Liga","Ray Palmer|Tim Zanetti");
+write("Nathaniel Adam","Capitão Átomo I · A frente europeia",
+ "Nathaniel apareceu em 1961. Em 1975, entrou na formação de Paris com Beth Chapel. Na Crise de 1985, denunciou uma tentativa de captura de tecnologia alienígena. Morreu em 2006, na guerra de Rann e Thanagar.",
+ "Novos vigilantes|Liga Europa|Crise Cósmica|Crise Infinita","Beth Chapel|Cameron Scott");
+write("Cameron Scott","Capitão Átomo II · Entre duas gerações",
+ "Depois da morte de Nathaniel Adam na Crise Infinita, Cameron assumiu em 2007. O documento 12 encerra sua carreira com a morte em 2014. Tim Zanetti, até então conhecido como Breach, recebeu o manto no ano seguinte.",
+ "Crise Infinita|Cadmus","Nathaniel Adam|Tim Zanetti");
+write("Carter Hall","Gavião Negro · A vaga de Sandman",
+ "Carter estreou em 1940 e entrou na Sociedade após a morte de Wesley em 1942. Integrou a Liga de 1960 com Shiera. Em 1969, Metamorfo assumiu sua vaga. A morte de Carter em 2000 antecede a aparição de Bashir em dezessete anos.",
+ "Sete Soldados|Projeto M|Liga da Justiça|Brainiac|Destino — Carter Hall","Shiera Hall|Fel Andar|Deus Gavião");
+write("Shiera Hall","Mulher-Gavião · As duas primeiras equipes",
+ "Shiera estreou em 1940. Fez parte da Sociedade suspensa na década de 1950 e da Liga em 1960. Em 1963, Batman assumiu a vaga. A carreira posterior de Shayera Hol pertence a uma pessoa distinta.",
+ "Sete Soldados|Liga da Justiça|Aliança da Justiça","Carter Hall|Shayera Hol");
+write("Fel Andar","Gavião Negro II · O infiltrado",
+ "Fel Andar ocupou o manto em 1989. Em 1991, foi desmascarado e perdeu o direito de usá-lo. A passagem de Fel terminou quinze anos antes de Katar Hol assumir a terceira posição da linhagem.",
+ "Perdas|Guerra dos Deuses|Crise Infinita","Carter Hall|Katar Hol");
+write("Katar Hol","Gavião Negro III · O caminho de Thanagar",
+ "Katar atuava em Thanagar quando Adam Strange evitou a crise diplomática de 1967. Participou da defesa cósmica em 1985 e assumiu o manto em 2006. Morreu durante a crise institucional de 2019. Shayera sobreviveu.",
+ "Guerra Rann–Thanagar: antecedentes|Crise Cósmica|Crise Infinita|Dissolução","Shayera Hol|Fel Andar|Adam Strange");
+write("Shayera Hol","Mulher-Gavião · A sobrevivente de Thanagar",
+ "Shayera já atuava em Thanagar em 1967. Combateu ao lado de Katar na Crise de 1985 e assumiu o manto de Mulher-Gavião em 2006. Sobreviveu à crise em que Katar morreu em 2019.",
+ "Guerra Rann–Thanagar: antecedentes|Crise Infinita|Dissolução","Katar Hol|Shiera Hall");
+write("Adam Strange","Rann · O diplomata e a guerra",
+ "Em 1967, Adam conseguiu evitar um incidente entre Rann e Thanagar. Em 1982, ajudou as colônias ameaçadas por Darkseid. Décadas de mediação não impediram a guerra de 2006, quando um sinal dos dois mundos voltou a mobilizá-lo com Valor.",
+ "Guerra Rann–Thanagar: antecedentes|Grande Escuridão|Lightning Saga","Katar Hol|Shayera Hol|Darkseid");

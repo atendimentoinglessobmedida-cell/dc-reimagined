@@ -24,6 +24,7 @@ export const families=[
  ["Max Faraday","Jenny Faraday","Irmãos · Documento 16"]
 ];
 const names:Record<string,string>={
+ "Arthur":"Arthur Curry","Starman III":"David Knight","Questão II":"Renee Montoya","Giovanni":"Giovanni Zatara","Zachary":"Zachary Zatara","Stargirl":"Courtney Whitmore","Homem-Borracha":"Patrick O’Brian","Johnny Quick":"Johnny Chambers","Liberty Belle":"Libby Lawrence","Capitão Cometa":"Captain Comet I","Backlash":"Marc Slayton","Deathblow":"Michael Cray","Speedy":"Roy Harper","Kid Flash":"Wally West","Matthew":"Matthew Tyler","Fate II":"Hector Hall","Pantera II":"Yolanda","Raio Negro":"Jefferson Pierce","Caçadora":"Helena Bertinelli",
  "Rising Sun":"Sol Nascente","August General in Iron":"General de Ferro","Thunderlord":"Senhor do Trovão","Owlwoman":"Mulher-Coruja","Little Mermaid":"Pequena Sereia","Doll Man":"Darrell Dane","Human Bomb":"Roy Lincoln","Human Bomb II":"Andy Franklin","Lady Fantasma II":"Dee Tyler","Starman IV":"Jack Knight","Nightshade":"Sombra da Noite","Breach":"Tim Zanetti","Rex Stewart":"Warhawk","Static":"Super Choque","Americommando":"Tex Thomson","Firebrand":"Rod Reilly","Ray I":"Langford Terrill",
  "Capitão Átomo III":"Tim Zanetti","Lady Fantasma":"Sandra Knight","Bomba Humana":"Roy Lincoln","Homem-Boneco":"Darrell Dane","Musketeer":"André Chavard","Legionary":"Giovanni Rossi","Ranger":"William Taylor","Ray":"Langford Terrill","Air Wave":"Larry Jordan","Firebrand II":"Danette Reilly","Capitão Átomo":"Nathaniel Adam","Superboy":"Conner Kent","Bruce":"Bruce Wayne","Bruce Jr.":"Bruce Wayne Jr.","Azrael":"Jean-Paul Valley",Damian:"Damian Wayne",Dick:"Dick Grayson",Jason:"Jason Todd",Tim:"Tim Drake",Stephanie:"Stephanie Brown",Carrie:"Carrie Kelley",Barbara:"Barbara Gordon",
  "Kal-El":"Clark Kent",Conner:"Conner Kent",Christopher:"Christopher Kent",Jay:"Jay Garrick",Barry:"Barry Allen",Wally:"Wally West",Bart:"Bart Allen",Alan:"Alan Scott",Hal:"Hal Jordan",John:"John Stewart",Kyle:"Kyle Rayner",Jessica:"Jessica Cruz",
@@ -37,8 +38,15 @@ function add(label:string,...facts:string[]){
  if(key!==label)row.add(label);
  for(const f of facts)if(f)row.add(f);
 }
-for(const [name,kind,note,source] of selection)add(name,kind+" · "+source,note);
+for(const [name,kind,note,source] of selection)add(name==="Rex"&&kind==="Adaptações da animação"?"Rex Stewart":name,kind+" · "+source,note);
 add("Dan Dyna-Mite","Corporação Infinito · 1946","Morreu em 1951 ao proteger Sandy durante a traição de Tigress. Dan Garret é outra pessoa. · Documento 17");
+add("Michael Cray","Deathblow · 1982");
+add("Marc Slayton","Backlash · 1982");
+add("Jenny Sparks","Entidade elétrica · 1900–2000","Stormwatch Black · 1996");
+add("Jenny Quantum","Nascimento em 2000 · Documento 16");
+add("Synergy","SkyWatch · 2008","Morte em World’s End · 2010");
+add("Adam Strange","Rann · mediação diplomática em 1967");
+add("Galatea","Cadmus · 2015","Clone distinto de Kara Zor-El");
 add("Tex Thomson","Senhor América → Americommando");
 add("Barbara Gordon","Batgirl · 1965–1976","Oráculo a partir de 1976","Aves de Rapina · 1981","Tim Drake assume Oráculo II após a morte de Barbara em 2016.");
 add("Bruce Wayne","Batman · 1958–1993","Cofundador externo da Liga em 1960","Idealizador dos Renegados em 1966","Fundador da Corporação Batman após a aposentadoria","O avatar digital preserva conhecimentos após a morte de Bruce.");
