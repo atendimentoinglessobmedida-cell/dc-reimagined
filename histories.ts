@@ -1,6 +1,7 @@
+import {portraits} from "./portraits";
 import {biographies} from "./atlas";
 import {type Biography} from "./villains";
-export const histories:Record<string,Biography>={};
+export const histories:Record<string,Biography>={...portraits};
 function write(name:string,theme:string,story:string,events:string,links:string){
  histories[name]={theme,story,appearances:events.split("|"),connections:links.split("|")};
 }
