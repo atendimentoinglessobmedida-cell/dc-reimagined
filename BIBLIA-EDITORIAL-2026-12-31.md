@@ -53,3 +53,7 @@ O manto de Kent Nelson e seus sucessores é Fate, sem Doctor ou Doutor. Meia-Noi
 ## Capitão Átomo III — decisão autoral posterior
 
 Tim Zanetti, antes conhecido como Breach, é o Capitão Átomo III. A referência visual é o Doutor Manhattan de Watchmen, com o corpo coberto por um uniforme. A referência é exclusivamente estética. A estreia como Capitão Átomo em 2015 e a morte no Kansas em 2022 seguem a cronologia adaptada. Ryan Choi é Átomo III, de uma linhagem distinta.
+
+## Meia-Noite — sucessão encerrada por decisão autoral
+
+Os únicos titulares, em ordem, são Charles M. McNider, Beth Chapel e Pieter Anton Cross. A cronologia adaptada registra as carreiras de 1943 a 1954, de 1974 a 1988 e de 1989 a 2020. A aposentadoria de Cross encerra a linhagem. Midnight, da Quality, permanece distinto dos três.

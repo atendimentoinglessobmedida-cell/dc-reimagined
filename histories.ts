@@ -105,3 +105,13 @@ for(const [name,role,birth,start,end,death,text] of biographies){
  appearances:[],connections:peers.map(b=>b[0])};
 }
 
+
+write("Charles M. McNider","Meia-Noite I · A vaga de Richard Occult",
+ "Em 1943, Charles M. McNider entrou na Sociedade quando Richard Occult se aposentou. No ano seguinte, participou da missão de proteção civil All-Star Squadron. A perseguição política de 1954 o afastou do campo. Charles viveu até 1976 e pôde acompanhar o início da carreira de Beth. O agente Midnight dos Combatentes seguiu outra trajetória.",
+ "Comando das Criaturas|All-Star Squadron|Caça às bruxas|Destino — Charles M. McNider","Beth Chapel|Pieter Anton Cross|Midnight");
+write("Beth Chapel","Meia-Noite II · A embaixada de Paris",
+ "Vinte anos depois da saída de Charles, Beth estreou em 1974. Em 1975, integrou a primeira formação da Liga Europa, em Paris, ao lado de Godiva e do Mosqueteiro II. A Invasão de 1988 custou a vida de Beth e de Godiva. O segundo mandato terminou ali.",
+ "Nova geração|Liga Europa|Invasão","Charles M. McNider|Pieter Anton Cross|Godiva");
+write("Pieter Anton Cross","Meia-Noite III · O último titular",
+ "Pieter Anton Cross assumiu em 1989, no ano seguinte à morte de Beth. Em 1994 passou a integrar a Liga Europa e continuou a servir na embaixada no novo milênio. Sobreviveu à dissolução da estrutura regional em 2019. Sua aposentadoria, em 2020, encerrou a história dos três Meia-Noite.",
+ "Perdas|Dissolução|Batalhão da Justiça","Charles M. McNider|Beth Chapel");

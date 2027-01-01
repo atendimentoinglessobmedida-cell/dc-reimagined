@@ -22,7 +22,7 @@ Correções da cronologia pública:
 - 2010 — World’s End — Catástrofe regional; Tao trai aliados, Synergy morre, Spartan destruído, Bendix preso. Miranda Zero e Aleph coordenam Global Frequency.
 - 2015 — Cadmus — Galatea, Long Shadow, Wind Dragon, Juice, Shifter e Downpour são produtos de Cadmus. Long Shadow denuncia experimentos; Tim Zanetti, antes Breach, estreia como Capitão Átomo III.
 - 2017 — Metal — Barbatos e metais exóticos ameaçam infraestrutura; Damian recebe auxílio de pesquisadores de Khufu. Deus Gavião só estreia em 2020.
-- 2020 — Batalhão da Justiça — Luthor prepara programa de controle metahumano; Magog assume comando em 2021. Deus Gavião estreia. Pieter Cross aposenta-se.
+- 2020 — Batalhão da Justiça — Luthor prepara programa de controle metahumano; Magog assume comando em 2021. Deus Gavião estreia. Pieter Anton Cross aposenta-se.
 - 2024 — A nova Liga — Christopher, Núbia, Damian, Bart, Jessica, Khalid, Lady Marte, Freddy, Olivia, Nightstar, Vixen e Jaime. Renegados dissolvidos; sobreviventes redistribuídos. Diana e Kal-El retiram-se.
 - 2025 — Authority — Jackson King supervisiona Majestic, Void, Ladytron, Engenheira e Hawksmoor. WildC.A.T.s: Zealot, Savant, Backlash, Grunge, Freefall. Stormwatch: Union, Hellstrike, Diva, Stratos, Nautika, Cannon, Prism. Transferências propostas exclusivas; Apollo morreu em 2023.
 - 2026 — Titãs renascem — Estelar e Mutano orientam Terry, Kai-Ro, Mareena, Warhawk, Micron, Gear, Max, Zeta e Carrie Kelley. Sem sucessões simultâneas.
@@ -35,4 +35,4 @@ Correções da cronologia pública:
 - Verificar composição anual das equipes e exclusividade de transferências.
 - Verificar origens WildStorm em fontes primárias; datas adaptadas não são datas de publicação.
 - Distinguir Midnight (Quality) de Meia-Noite (McNider).
-- Confirmar a sucessão de Meia-Noite.
+- Sucessão definida pelo autor em três titulares. Charles M. McNider, Beth Chapel e Pieter Anton Cross.

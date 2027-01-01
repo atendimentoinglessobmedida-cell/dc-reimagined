@@ -13,7 +13,7 @@ Aquaman I Arthur 1959–1998; II Garth 1998–2011, morto em Flashpoint; III Jac
 - 1973 — Johnny Chambers — Em serviço
 - 1974 — Neon — Natural
 - 1975 — Greg Saunders — Natural
-- 1976 — Charles McNider — Natural
+- 1976 — Charles M. McNider — Natural
 - 1978 — Rex Tyler — Natural
 - 1979 — Libby Lawrence — Natural
 - 1980 — Al Pratt — Natural

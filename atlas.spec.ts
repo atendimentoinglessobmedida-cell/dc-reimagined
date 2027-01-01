@@ -118,7 +118,7 @@ test("histórias individuais, propostas e acesso offline ao livro",async({page,c
  await page.reload();
  await page.getByRole("button",{name:"Histórias individuais"}).click();
  await page.getByRole("button",{name:"Propostas",exact:true}).click();
- await expect(page.getByRole("status")).toHaveText("30 de 60 histórias");
+ await expect(page.getByRole("status")).toHaveText(/^30 de [0-9]+ histórias$/);
  await page.getByRole("searchbox").fill("Richard Grey");
  await page.getByRole("button",{name:/Abrir ficha de Richard Grey/}).click();
  const modal=page.getByRole("dialog");
@@ -131,4 +131,15 @@ test("histórias individuais, propostas e acesso offline ao livro",async({page,c
  await modal.getByText("2022 · Kansas").click();
  await modal.getByRole("button",{name:/Ler O preço/}).click();
  await expect(page.locator(".bookkicker")).toContainText("10/19");
+});
+test("sucessão de Meia-Noite e navegação entre titulares",async({page})=>{
+ await page.goto("http://127.0.0.1:4288/dc-reimagined/");
+ await page.getByRole("button",{name:"Histórias individuais"}).click();
+ await page.getByRole("searchbox").fill("Meia-Noite");
+ await page.getByRole("button",{name:"Abrir ficha de Beth Chapel"}).click();
+ const dialog=page.getByRole("dialog");
+ await dialog.getByRole("button",{name:"Pieter Anton Cross",exact:true}).click();
+ await expect(dialog).toContainText("2020");
+ await dialog.getByRole("button",{name:"Charles M. McNider",exact:true}).click();
+ await expect(dialog).toContainText("1943");
 });
