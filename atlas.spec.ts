@@ -143,3 +143,12 @@ test("sucessão de Meia-Noite e navegação entre titulares",async({page})=>{
  await dialog.getByRole("button",{name:"Charles M. McNider",exact:true}).click();
  await expect(dialog).toContainText("1943");
 });
+test("perfis de WildStorm e passagem do século",async({page})=>{
+ await page.goto("http://127.0.0.1:4288/dc-reimagined/");
+ await page.getByRole("button",{name:"Histórias individuais"}).click();
+ await page.getByRole("searchbox").fill("Jenny Sparks");
+ await page.getByRole("button",{name:"Abrir ficha de Jenny Sparks"}).click();
+ const modal=page.getByRole("dialog");
+ await modal.getByRole("button",{name:"Jenny Quantum",exact:true}).click();
+ await expect(modal).toContainText("2000");
+});

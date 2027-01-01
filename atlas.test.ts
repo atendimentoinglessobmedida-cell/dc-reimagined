@@ -130,3 +130,10 @@ test("separa Rex Stewart de Rex Tyler e consolida os nomes de campo",()=>{
  expect(chapters[7][1]).not.toContain("Jason retorna Capuz Vermelho");
  expect(chapters[10][1]).not.toContain("Troia permanece Mulher-Maravilha e líder");
 });
+test("eventos de WildStorm e Gotham não reabrem destinos",()=>{
+ expect(histories["Jenny Sparks"].story).toContain("2000");
+ expect(histories["Jenny Quantum"].story).toContain("2000");
+ expect(histories.Apollo.story).toContain("confirma a morte");
+ expect(histories["Capuz Vermelho"].story).toContain("Jason Todd morreu em 1989");
+ expect(histories["Cassandra Cain"].story).toContain("Órfã");
+});
