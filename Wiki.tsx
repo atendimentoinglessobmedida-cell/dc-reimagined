@@ -1,3 +1,4 @@
+import {histories,proposedNames} from "./histories";
 import {houses} from "./households";
 import {useRef,useState,useEffect} from "react";
 import {byTitle,villains,villainRows} from "./villains";
@@ -14,7 +15,7 @@ export function RecordButton({name,open,compact=false}:{name:string;compact?:boo
  const [path,go]=useState<string[]>([]);
  const current=path.at(-1)??name;
  const entry=peopleByName.get(current);
- const bio=villains[current];
+ const bio=villains[current]??histories[current];
  const relatives=families.filter(([child,parents])=>child===current||parents.split(" e ").includes(current));
  const suit=uniforms.find(r=>r[0]===current);
  useEffect(()=>{
@@ -23,7 +24,7 @@ export function RecordButton({name,open,compact=false}:{name:string;compact?:boo
   heading.current?.focus();
   dialog.current?.scrollTo(0,0);
  },[path]);
- const link=(n:string)=>peopleByName.has(n)||villains[n]?
+ const link=(n:string)=>peopleByName.has(n)||villains[n]||histories[n]?
  <button key={n} onClick={()=>go([...path,n])}>{n}</button>:<span key={n}>{n}</span>;
  return <>
  <button onClick={()=>go([name])} aria-label={"Abrir ficha de "+name}>{compact?name:"Abrir ficha de "+name}</button>
@@ -33,7 +34,7 @@ export function RecordButton({name,open,compact=false}:{name:string;compact?:boo
  <small>DC REIMAGINED · TERRA ÚNICA</small>
  <h2 ref={heading} tabIndex={-1}>{current}</h2>
  {bio&&<><h3>{bio.theme}</h3><p>{bio.story}</p></>}
- {entry&&<details open={!bio}><summary>Identidade e registros</summary>
+ {entry&&<details key={current} open={!bio}><summary>Identidade e registros</summary>
  <ul>{entry.slice(1).map(line=><li key={line}>{line}</li>)}</ul></details>}
  {relatives.length>0&&<><h3>Família</h3>{relatives.map(([child,parents,kind])=>
  <div className="relations" key={child}>{child===current?parents.split(" e ").map(link):link(child)}<small>{kind}</small></div>)}</>}
@@ -46,7 +47,7 @@ export function RecordButton({name,open,compact=false}:{name:string;compact?:boo
  return <details key={title}><summary>{event[0]} · {title}</summary><p>{event[2]}</p>
  {index>=0&&<button onClick={()=>{dialog.current?.close();open(index)}}>Ler {edition[index][0]}</button>}</details>
  })}</>}
- {!!bio?.connections.length&&<><h3>Ver também</h3><div className="relations">{bio.connections.map(link)}</div></>}
+ {!!bio?.connections.length&&<><h3>{proposedNames.has(current)?"Outros titulares":"Ver também"}</h3><div className="relations">{bio.connections.filter(n=>!relatives.some(([child,parents])=>child===n||parents.split(" e ").includes(n))).map(link)}</div></>}
  </dialog>}
  </>;
 }
@@ -87,4 +88,23 @@ export function FamilyIndex({open}:Props){
  </div>)}
  </article>)}</div>
  </section>
+}
+export function HistoryIndex({open}:Props){
+ const [search,setSearch]=useState("");
+ const [mode,setMode]=useState("Todas");
+ const list=Object.entries(histories).filter(([name,bio])=>
+ (mode==="Todas"||proposedNames.has(name)===(mode==="Propostas"))&&
+ normalize([name,bio.theme,bio.story,...bio.appearances,...bio.connections].join(" ")).includes(normalize(search.trim()))
+ ).sort(([a],[b])=>a.localeCompare(b,"pt-BR"));
+ return <section className="directory"><h2>Histórias individuais</h2>
+ <p>Consulte as trajetórias da Terra única. As biografias do documento 19 conservam o status de proposta.</p>
+ <label>Buscar pessoa, manto ou evento <input type="search" value={search} onChange={e=>setSearch(e.target.value)}/></label>
+ <div className="filters">{["Todas","Trajetórias","Propostas"].map(m=>
+ <button key={m} aria-pressed={mode===m} onClick={()=>setMode(m)}>{m}</button>)}</div>
+ <p role="status">{list.length} de {Object.keys(histories).length} histórias</p>
+ <div className="grid">{list.map(([name,bio])=><article key={name}>
+ <small>{bio.theme}</small><h3>{name}</h3>
+ <p>{proposedNames.has(name)?bio.story:bio.story.split(/(?<=\.) (?=[A-ZÁÉÍÓÚ])/)[0]}</p>
+ <RecordButton name={name} open={open}/>
+ </article>)}</div></section>
 }

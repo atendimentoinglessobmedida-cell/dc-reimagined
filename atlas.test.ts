@@ -101,3 +101,16 @@ test("todos os vínculos têm família e fichas nas duas pontas",()=>{
  for(const [name,related] of families)for(const member of [name,...related.split(" e ")])expect(names.has(member),member).toBe(true);
  expect(families.find(r=>r[0]==="Christopher Kent")?.[2]).toMatch(/Acolhimento/);
 });
+import {histories,proposedNames} from "./histories";
+test("histórias com registros individuais, eventos e referências válidos",()=>{
+ const names=new Set(people.map(r=>r[0]));
+ expect(Object.keys(histories).length).toBe(60);
+ expect(proposedNames.size).toBe(30);
+ const missing=new Set<string>();
+ for(const [name,bio] of Object.entries({...histories,...villains})){
+  if(!names.has(name))missing.add(name);
+  for(const n of bio.connections)if(!names.has(n))missing.add(n);
+  for(const title of bio.appearances)expect(byTitle.has(title),name+" · "+title).toBe(true);
+ }
+ expect([...missing]).toEqual([]);
+});

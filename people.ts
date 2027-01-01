@@ -38,6 +38,7 @@ function add(label:string,...facts:string[]){
  for(const f of facts)if(f)row.add(f);
 }
 for(const [name,kind,note,source] of selection)add(name,kind+" · "+source,note);
+add("Dan Dyna-Mite","Corporação Infinito · 1946","Morreu em 1951 ao proteger Sandy durante a traição de Tigress. Dan Garret é outra pessoa. · Documento 17");
 add("Tex Thomson","Senhor América → Americommando");
 add("Barbara Gordon","Batgirl · 1965–1976","Oráculo a partir de 1976","Aves de Rapina · 1981","Tim Drake assume Oráculo II após a morte de Barbara em 2016.");
 add("Bruce Wayne","Batman · 1958–1993","Cofundador externo da Liga em 1960","Idealizador dos Renegados em 1966","Fundador da Corporação Batman após a aposentadoria","O avatar digital preserva conhecimentos após a morte de Bruce.");
